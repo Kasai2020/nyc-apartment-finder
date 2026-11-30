@@ -1,0 +1,2483 @@
+[
+  {
+    "id": "one-blue-slip",
+    "name": "One Blue Slip",
+    "address": "1 Blue Slip, Brooklyn, NY 11222",
+    "neighborhood": "Greenpoint",
+    "lat": 40.7369,
+    "lng": -73.959,
+    "priceMin": 4040,
+    "priceMax": 4040,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/one-blue-slip/026n",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Specific available 1BR #026N. Unit photos + floor plan from StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Doorman + concierge",
+      "In-unit washer/dryer",
+      "Gym, media room, roof deck",
+      "Waterfront, Handel Architects (2018)"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/8cd0888ae8042940810efd7510d42fe2-full.webp",
+      "https://photos.zillowstatic.com/fp/696d9e0e144cbe7d2e9e944d2f746768-full.webp",
+      "https://photos.zillowstatic.com/fp/d9c0162f217327de747fdad594c45889-full.webp",
+      "https://photos.zillowstatic.com/fp/439074f0ed184b0cba0c5250561c41cc-full.webp",
+      "https://photos.zillowstatic.com/fp/653dd373e6911115358cb2a54b2a8ef7-full.webp",
+      "https://photos.zillowstatic.com/fp/5a7dbf0e110746ddeacd3ca4398f3323-full.webp",
+      "https://photos.zillowstatic.com/fp/54a97a099520264fc1474dee9edc5c57-full.webp",
+      "https://photos.zillowstatic.com/fp/bdcf781010d50faaecce871891f717bd-full.webp",
+      "https://photos.zillowstatic.com/fp/e699da02b99a5f04923076c5e33af4dd-full.webp",
+      "https://photos.zillowstatic.com/fp/1026c3d35a27fbf13763d635a76acc1f-full.webp",
+      "https://photos.zillowstatic.com/fp/24b7f699dbbcc65619af58402121b1d1-full.webp",
+      "https://photos.zillowstatic.com/fp/0042a731dd1aeb29129eacc94aa5d9b4-full.webp",
+      "https://photos.zillowstatic.com/fp/6c4ad229a5d52cca45d079db7e7510a8-full.webp",
+      "https://photos.zillowstatic.com/fp/4aad43d04a5f3889aac406266cec9ee1-full.webp",
+      "https://photos.zillowstatic.com/fp/f9b84228e728d3e6500ed724f8f937b5-full.webp",
+      "https://photos.zillowstatic.com/fp/6b8de6320c2e0b4a87ffa6a3d87f73f7-full.webp",
+      "https://photos.zillowstatic.com/fp/1b48d5e3cd1e8cc17a45bb5751a9ac39-full.webp",
+      "https://photos.zillowstatic.com/fp/8cc166c96b28e6979dbe9ec9fda55aba-full.webp",
+      "https://photos.zillowstatic.com/fp/d646682103b0d6d49b51985f9028b47d-full.webp",
+      "https://photos.zillowstatic.com/fp/5ccaecc3b65bb5e5f9b21e7487f38a82-full.webp",
+      "https://photos.zillowstatic.com/fp/120172665bea317f2434436ccb1a31fc-full.webp",
+      "https://photos.zillowstatic.com/fp/de74e2f2da5c12a898c014c1e73641e6-full.webp",
+      "https://photos.zillowstatic.com/fp/1b341c7dab66235a470506685686320d-full.webp",
+      "https://photos.zillowstatic.com/fp/09165ff0d32893db778d5b606c4f5b86-full.webp",
+      "https://photos.zillowstatic.com/fp/b146821256f3b43b13fc1e4c3c719589-full.webp",
+      "https://photos.zillowstatic.com/fp/44e9f1c18e7f3535657aefc7671e1978-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 38,
+        "label": "Walk 12m → Greenpoint Av · G → My office · ~38m"
+      },
+      "gf": {
+        "minutes": 25,
+        "label": "Walk 13m → Vernon Blvd-Jackson Av · 7 → GF's office · ~25m"
+      }
+    }
+  },
+  {
+    "id": "eagle-west",
+    "name": "Eagle + West",
+    "address": "1 Eagle St, Brooklyn, NY 11222",
+    "neighborhood": "Greenpoint",
+    "lat": 40.7339,
+    "lng": -73.9596,
+    "priceMin": 4685,
+    "priceMax": 6420,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/eagle-west",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "6 one-beds listed; lower floors are in budget.",
+    "highlights": [
+      "Floor plan included",
+      "Pool + full gym",
+      "Doorman + concierge",
+      "In-unit washer/dryer",
+      "OMA-designed waterfront towers (2022)",
+      "~7 min walk to Greenpoint Av G"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/4aad9a6ea25bed6a67cc1c0c3b1c1941-full.webp",
+      "https://photos.zillowstatic.com/fp/f5ddb875034fdc93f0fde52f223453a7-full.webp",
+      "https://photos.zillowstatic.com/fp/714f8099adb4c4b5bccfcd00190fdb37-full.webp",
+      "https://photos.zillowstatic.com/fp/dd34af2fd155f4432c939d533a0f1052-full.webp",
+      "https://photos.zillowstatic.com/fp/9831224bd55130600b1eb9d894c85dbc-full.webp",
+      "https://photos.zillowstatic.com/fp/59fda27365f8fa042c517f2b858aa598-full.webp",
+      "https://photos.zillowstatic.com/fp/a9684b29203af87a36d080c3df7843d1-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 34,
+        "label": "Walk 8m → Greenpoint Av · G → My office · ~34m"
+      },
+      "gf": {
+        "minutes": 30,
+        "label": "Walk 18m → Vernon Blvd-Jackson Av · 7 → GF's office · ~30m"
+      }
+    }
+  },
+  {
+    "id": "the-dime",
+    "name": "The Dime",
+    "address": "275 S 5th St, Brooklyn, NY 11211",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7099,
+    "lng": -73.9583,
+    "priceMin": 5200,
+    "priceMax": 5200,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-dime/8i",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "#8I: 1.5 months free on 13-mo lease (~$4,600 net). Available Dec 12.",
+    "highlights": [
+      "Floor plan included",
+      "Net effective ~$4,600",
+      "Skyline + bridge views",
+      "Doorman, roof deck, gym",
+      "In-unit washer/dryer",
+      "Steps to Marcy Av J/M/Z"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/df19717989062e66936d391dc6fb76c5-full.webp",
+      "https://photos.zillowstatic.com/fp/93f73a37b043be81a6e1b071771a145c-full.webp",
+      "https://photos.zillowstatic.com/fp/f5d3f621a102414789e289a69e686b4e-full.webp",
+      "https://photos.zillowstatic.com/fp/6d42084e171a5366e7e1697a173a6999-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 32,
+        "label": "Walk 11m → Metropolitan Av · G → My office · ~32m"
+      },
+      "gf": {
+        "minutes": 37,
+        "label": "Walk 13m → Bedford Av · L (+1 transfer) → GF's office · ~37m"
+      }
+    }
+  },
+  {
+    "id": "325-kent",
+    "name": "325 Kent Avenue",
+    "address": "325 Kent Avenue, Brooklyn, NY 11249",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7135,
+    "lng": -73.9669,
+    "priceMin": 4812,
+    "priceMax": 4812,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/325-kent-avenue-brooklyn/607",
+    "status": "watch",
+    "asOf": "2026-11-29",
+    "note": "No units available in building now. Showing past 1BR #607 ($4,812) for unit photos + floor plan; watch for openings.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Overlooks Domino Park",
+      "Full-time doorman",
+      "Private terraces in many 1BRs",
+      "SHoP Architects (2017)"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/d6b9da3317ba945557c1611e9f21228d-full.webp",
+      "https://photos.zillowstatic.com/fp/01b24fb90924c90def42613d7579bc75-full.webp",
+      "https://photos.zillowstatic.com/fp/bd667202cc3e8e4ac9da7e1f367be2a8-full.webp",
+      "https://photos.zillowstatic.com/fp/3da85f2397b15ec60dbc8ea2a2eefd09-full.webp",
+      "https://photos.zillowstatic.com/fp/dbc888c3ee5306041aaab892ff1eaa8e-full.webp",
+      "https://photos.zillowstatic.com/fp/8bd4daa42bf4624444e32bf3f8b3168c-full.webp",
+      "https://photos.zillowstatic.com/fp/fed99787ffc5821f608b4899c6eded12-full.webp",
+      "https://photos.zillowstatic.com/fp/fa91f0dba1cdee3a68daadb2f8b221a8-full.webp",
+      "https://photos.zillowstatic.com/fp/87036f66be6ffe1e03c7675ca1e7f427-full.webp",
+      "https://photos.zillowstatic.com/fp/c528d8310b4d1c7a13a4080408094997-full.webp",
+      "https://photos.zillowstatic.com/fp/e6fbb5ccc76a935cf2baa07b9dd36cec-full.webp",
+      "https://photos.zillowstatic.com/fp/8190989ab2cf7d0644826eac617cc5c8-full.webp",
+      "https://photos.zillowstatic.com/fp/c96d2c5e3549e6eca367ee1f229e0dc3-full.webp",
+      "https://photos.zillowstatic.com/fp/030cb525b05d633483f2ca866212dabb-full.webp",
+      "https://photos.zillowstatic.com/fp/dc06c3bfca9049c2d7214749c342c331-full.webp",
+      "https://photos.zillowstatic.com/fp/1173ac969080ede142cbaf7ee5301c02-full.webp",
+      "https://photos.zillowstatic.com/fp/8d42adf6dea5f71a1ec1b662e8aa12a2-full.webp",
+      "https://photos.zillowstatic.com/fp/7edb55d0bca3664f33ba3139f51571e8-full.webp",
+      "https://photos.zillowstatic.com/fp/e68d16af7b3187c84af8d6897220dadf-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 42,
+        "label": "Walk 21m → Metropolitan Av · G → My office · ~42m"
+      },
+      "gf": {
+        "minutes": 40,
+        "label": "Walk 16m → Bedford Av · L (+1 transfer) → GF's office · ~40m"
+      }
+    }
+  },
+  {
+    "id": "hub",
+    "name": "Hub",
+    "address": "333 Schermerhorn Street, Brooklyn, NY 11217",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.6874,
+    "lng": -73.981,
+    "priceMin": 4527,
+    "priceMax": 4527,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/hub-333-schermerhorn-street-brooklyn/38l",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Specific available 1BR #38L. Unit photos + floor plan from StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Basically next door to my office",
+      "Year-round lap pool",
+      "Doorman + concierge",
+      "In-unit washer/dryer"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/39f86b87da384eeb5a7a2b74e64df0a2-full.webp",
+      "https://photos.zillowstatic.com/fp/6d1342830361b2022f9141e0b3ebebf4-full.webp",
+      "https://photos.zillowstatic.com/fp/7c361956594981b299eb8eaf808060e1-full.webp",
+      "https://photos.zillowstatic.com/fp/2210460c1ef79f150c86ded8b3d8252f-full.webp",
+      "https://photos.zillowstatic.com/fp/234e6c5cf87477d6c7ef3ac9cb79aebb-full.webp",
+      "https://photos.zillowstatic.com/fp/4d2748e6f6d37599fb9026918dc5f5bf-full.webp",
+      "https://photos.zillowstatic.com/fp/cc03fca6c7c22fc9c77b2dd95fe943c0-full.webp",
+      "https://photos.zillowstatic.com/fp/c67165a60b5006b3cc90eddafbde3405-full.webp",
+      "https://photos.zillowstatic.com/fp/2fb77421f9c7a27b289f0e526ba272a0-full.webp",
+      "https://photos.zillowstatic.com/fp/e0b0dffec0cbf8639e8baec01d9ab874-full.webp",
+      "https://photos.zillowstatic.com/fp/8854c69cd331c36d41b8ec3dc64782d1-full.webp",
+      "https://photos.zillowstatic.com/fp/28cc875afa757c1e0ce2d28d469648df-full.webp",
+      "https://photos.zillowstatic.com/fp/11b82536795c7f49627aeb2c5336d9cc-full.webp",
+      "https://photos.zillowstatic.com/fp/9e7d1fd6a8d7af3a5b43335de1ae3a63-full.webp",
+      "https://photos.zillowstatic.com/fp/6137fe496843d5558126de2bd7b9fcd0-full.webp",
+      "https://photos.zillowstatic.com/fp/9478ddb25428fdbae5d9ea0477b623cc-full.webp",
+      "https://photos.zillowstatic.com/fp/51e46acf022224a91aac3396b68b80c0-full.webp",
+      "https://photos.zillowstatic.com/fp/129e3e3b138d00d5def1e92cba064a09-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 1,
+        "label": "Walk 1 min"
+      },
+      "gf": {
+        "minutes": 30,
+        "label": "Walk 3m → Nevins St · 5 → GF's office · ~30m"
+      }
+    }
+  },
+  {
+    "id": "city-tower",
+    "name": "City Tower",
+    "address": "10 City Point, Brooklyn, NY 11201",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.6909,
+    "lng": -73.9832,
+    "priceMin": 4195,
+    "priceMax": 4195,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/city-tower/34d",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "#34D west-facing, walk-in closet. Available Dec 1. No fee.",
+    "highlights": [
+      "Floor plan included",
+      "Under budget",
+      "Doorman + concierge",
+      "In-unit Bosch washer/dryer",
+      "Residences start on floor 20",
+      "DeKalb Av B/Q/R downstairs"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/233499107971797508e37317bddebfde-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 8,
+        "label": "Walk 6m past Nevins St → My office · ~8m"
+      },
+      "gf": {
+        "minutes": 33,
+        "label": "Walk 6m → Nevins St · 5 → GF's office · ~33m"
+      }
+    }
+  },
+  {
+    "id": "80-dekalb",
+    "name": "80 Dekalb",
+    "address": "80 Dekalb Avenue, Brooklyn, NY 11201",
+    "neighborhood": "Fort Greene",
+    "lat": 40.6897,
+    "lng": -73.98,
+    "priceMin": 4079,
+    "priceMax": 4450,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/80-dekalb/5b",
+    "status": "watch",
+    "asOf": "2026-11-29",
+    "note": "No 1BR available now. Showing most recent 1BR #5B ($4,450, rented 11/29) for unit photos + floor plan; watch for new 1BRs.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Full-time doorman",
+      "9–11 ft ceilings",
+      "In-unit washer/dryer",
+      "LEED Silver"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/4afbe33a4c20d0279cdbe9406b2bc415-full.webp",
+      "https://photos.zillowstatic.com/fp/8db7439233d0f2456d18a01c2b67dda9-full.webp",
+      "https://photos.zillowstatic.com/fp/3bd0f8933a82d98916438f6ef1149e91-full.webp",
+      "https://photos.zillowstatic.com/fp/0ee0e602eb4e827b4d82fba3632212bf-full.webp",
+      "https://photos.zillowstatic.com/fp/e6c9fc6750562eef7975b93a6364c1a8-full.webp",
+      "https://photos.zillowstatic.com/fp/962a63e4ac4d798941d31ba23513c31a-full.webp",
+      "https://photos.zillowstatic.com/fp/342d4b14f7ae42455bb26a872369a68a-full.webp",
+      "https://photos.zillowstatic.com/fp/1a1a220d06de12cc403efbfbbb6e6e31-full.webp",
+      "https://photos.zillowstatic.com/fp/aa7dc6ffe43ff84c24b276b8ce836132-full.webp",
+      "https://photos.zillowstatic.com/fp/0e7f3813c74037568465c6b93bc7dd70-full.webp",
+      "https://photos.zillowstatic.com/fp/0bcd7828e6d8707b01696b50262a9665-full.webp",
+      "https://photos.zillowstatic.com/fp/4bbc06887a4714633c86b22a2869643f-full.webp",
+      "https://photos.zillowstatic.com/fp/624eb1efdd06aeba53bd8287bd3b9f48-full.webp",
+      "https://photos.zillowstatic.com/fp/01952aec47a7fc720fad83f007ab2c83-full.webp",
+      "https://photos.zillowstatic.com/fp/c49efb3b07a74bbe4e9543030e3adc5f-full.webp",
+      "https://photos.zillowstatic.com/fp/8f1369aab9d68270235df01d2d1e11a6-full.webp",
+      "https://photos.zillowstatic.com/fp/2087ea5f4d0a1cbb1beb0d83a53a3a20-full.webp",
+      "https://photos.zillowstatic.com/fp/9f8434d3725fd9009ca19db1614f3338-full.webp",
+      "https://photos.zillowstatic.com/fp/3d788e80520f84c60d030d607607c081-full.webp",
+      "https://photos.zillowstatic.com/fp/fa35b60493f51c7583e4ebc3356d9363-full.webp",
+      "https://photos.zillowstatic.com/fp/46b7b48056815f01eaeeec95221b53df-full.webp",
+      "https://photos.zillowstatic.com/fp/04b5cd0216b99f0265a9de3016cc9697-full.webp",
+      "https://photos.zillowstatic.com/fp/6d007188d907dbeb0c85d3b054d1f132-full.webp",
+      "https://photos.zillowstatic.com/fp/6c5fa85edbdeca7b34d5613ca4456b8d-full.webp",
+      "https://photos.zillowstatic.com/fp/4825ec5a03a232a196663673f1ea804d-full.webp",
+      "https://photos.zillowstatic.com/fp/35cb1285329f5993083e4f2aed3e57cf-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 7,
+        "label": "Walk 5m past Nevins St → My office · ~7m"
+      },
+      "gf": {
+        "minutes": 32,
+        "label": "Walk 5m → Nevins St · 5 → GF's office · ~32m"
+      }
+    }
+  },
+  {
+    "id": "100-atlantic",
+    "name": "The Atlantic",
+    "address": "100 Atlantic Ave, Brooklyn, NY 11201",
+    "neighborhood": "Cobble Hill",
+    "lat": 40.6913,
+    "lng": -73.9963,
+    "priceMin": 4540,
+    "priceMax": 4540,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/100-atlantic-avenue-brooklyn/m3",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "#M3 available Dec 1.",
+    "highlights": [
+      "Floor plan included",
+      "Landmark building, renovated",
+      "Doorman + elevator",
+      "Roof deck + gym",
+      "Maple floors, big closets",
+      "~6 min walk to Borough Hall 4/5"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/599dcfbd0a40a660de47e421e66d8b5b-full.webp",
+      "https://photos.zillowstatic.com/fp/ff6395190a07528300137fb59307d97f-full.webp",
+      "https://photos.zillowstatic.com/fp/a71c6bc5d5ad13b9b3ceb59c95ebaeb7-full.webp",
+      "https://photos.zillowstatic.com/fp/1dbf25ec9dcb3dde78f6fda1eb221400-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 17,
+        "label": "Walk 9m → Borough Hall · 4 → My office · ~17m"
+      },
+      "gf": {
+        "minutes": 34,
+        "label": "Walk 9m → Borough Hall · 4 → GF's office · ~34m"
+      }
+    }
+  },
+  {
+    "id": "society-degraw",
+    "name": "Society Brooklyn at Degraw",
+    "address": "500 Degraw Street, Brooklyn, NY 11217",
+    "neighborhood": "Carroll Gardens",
+    "lat": 40.68068,
+    "lng": -73.98836,
+    "priceMin": 3675,
+    "priceMax": 4165,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/society-brooklyn-at-degraw/214",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Specific available 1BR #214. Unit photos + floor plan from StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "New 2025 building",
+      "Pool + gym",
+      "Full-time doorman",
+      "In-unit washer/dryer"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/3b6326ba9931d383815ebdcd294c71ca-full.webp",
+      "https://photos.zillowstatic.com/fp/aaf742928be78fbf93c93f29f413c6d0-full.webp",
+      "https://photos.zillowstatic.com/fp/f98696c7e9dbd853748a8deee8d65e49-full.webp",
+      "https://photos.zillowstatic.com/fp/922ff2d3c7d725a7da5337dbe8ac7b12-full.webp",
+      "https://photos.zillowstatic.com/fp/6b60e46e797693e38081e245ddf9a344-full.webp",
+      "https://photos.zillowstatic.com/fp/c1f70d68918d1353d7216f857fdf1608-full.webp",
+      "https://photos.zillowstatic.com/fp/48100ffd29c936f2f8f1c8ceb66e3e15-full.webp",
+      "https://photos.zillowstatic.com/fp/fff6f635b89e0eb5860067d9551719c1-full.webp",
+      "https://photos.zillowstatic.com/fp/ef76b1613068938a1dc3be37d3464fe5-full.webp",
+      "https://photos.zillowstatic.com/fp/854c2ba9174ddc8cefdb672b3c36eafd-full.webp",
+      "https://photos.zillowstatic.com/fp/f22589616473a30a8d275e761559e416-full.webp",
+      "https://photos.zillowstatic.com/fp/d86a7121e179eaed64fba27b236f2789-full.webp",
+      "https://photos.zillowstatic.com/fp/c1aae56dc73a7c348ede2853606408e3-full.webp",
+      "https://photos.zillowstatic.com/fp/272a384f37bc6b9e13ce400f1b611bac-full.webp",
+      "https://photos.zillowstatic.com/fp/e2676746303f4bdd52323734435fdb38-full.webp",
+      "https://photos.zillowstatic.com/fp/8d2fd13292d298ed16f0c999efaef045-full.webp",
+      "https://photos.zillowstatic.com/fp/dfefecfac787fe5618d1265af7de8d2c-full.webp",
+      "https://photos.zillowstatic.com/fp/1f5ba0d133504a94f21c327a8fdef8fc-full.webp",
+      "https://photos.zillowstatic.com/fp/4353ba9b9ebc0ed9c6343b437c4d1275-full.webp",
+      "https://photos.zillowstatic.com/fp/d78dc720e35d9f5f79d92166c8d6ed2d-full.webp",
+      "https://photos.zillowstatic.com/fp/8489afadcb7fbab39c3d4728e22af4d1-full.webp",
+      "https://photos.zillowstatic.com/fp/c8e407a68679bcdf925777f4515b6c4e-full.webp",
+      "https://photos.zillowstatic.com/fp/56049146f9870228cb7c81ee7ebe7005-full.webp",
+      "https://photos.zillowstatic.com/fp/ec3e87c576193df9f29ecb2fbe27e1b7-full.webp",
+      "https://photos.zillowstatic.com/fp/7ef4b4bfee12707f96dbe2221ef274fe-full.webp",
+      "https://photos.zillowstatic.com/fp/aaf423a18e2b47975104e7472f72e0ce-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 15,
+        "label": "Walk 15 min"
+      },
+      "gf": {
+        "minutes": 43,
+        "label": "Walk 15m → Atlantic Av-Barclays Ctr · 5 → GF's office · ~43m"
+      }
+    }
+  },
+  {
+    "id": "the-fairmont",
+    "name": "The Fairmont",
+    "address": "300 E 75th St, New York, NY 10021",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7703,
+    "lng": -73.9567,
+    "priceMin": 5295,
+    "priceMax": 5295,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-fairmont/20g",
+    "status": "available",
+    "asOf": "2026-11-25",
+    "note": "#20G, just dropped $200. Slightly over budget.",
+    "highlights": [
+      "Floor plan included",
+      "24-hr doorman",
+      "Gym + roof deck",
+      "Separate kitchen",
+      "~3 min walk to 72 St Q",
+      "Easy ride to Grand Central"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/34a5c880dec93a0f9ac35a156b4805b9-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 40,
+        "label": "Walk 4m → 72 St · Q → My office · ~40m"
+      },
+      "gf": {
+        "minutes": 21,
+        "label": "Walk 7m → 77 St · 6 → GF's office · ~21m"
+      }
+    }
+  },
+  {
+    "id": "345e94",
+    "name": "345e94 ",
+    "address": "345 East 94th Street, New York, NY 10128",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7823,
+    "lng": -73.9458,
+    "priceMin": 4395,
+    "priceMax": 4795,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/345e94-345-east-94th-street-new_york/26d",
+    "status": "watch",
+    "asOf": "2026-11-29",
+    "note": "No 1BR available now. Showing most recent 1BR #26D ($4,795, rented 11/23) for unit photos + floor plan; watch for new 1BRs.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Renovated full-service building",
+      "Doorman + concierge",
+      "Terrace with river views",
+      "Quartz kitchens, Bosch appliances"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/5b07e278349095294fb5035459737d12-full.webp",
+      "https://photos.zillowstatic.com/fp/26dd04d125277355ca22bf40bbf9e015-full.webp",
+      "https://photos.zillowstatic.com/fp/5a9b018e32566f537533c6156b52d8bb-full.webp",
+      "https://photos.zillowstatic.com/fp/6f21a3722d5a7851c90a7547c3321235-full.webp",
+      "https://photos.zillowstatic.com/fp/9662e779b48eef662b826742db6cae05-full.webp",
+      "https://photos.zillowstatic.com/fp/712d42faf2e5f4a4d70eaf4730265524-full.webp",
+      "https://photos.zillowstatic.com/fp/2b52aef88988a7abf771d221cc3a2af7-full.webp",
+      "https://photos.zillowstatic.com/fp/461be11a51ba2c575a071d491ec223f6-full.webp",
+      "https://photos.zillowstatic.com/fp/824020dedfb051c163ab130d78cb7da8-full.webp",
+      "https://photos.zillowstatic.com/fp/d5fe1b7cd52437443d566c471cec32eb-full.webp",
+      "https://photos.zillowstatic.com/fp/eeb5d7b97d2dace404a65637ed0c6593-full.webp",
+      "https://photos.zillowstatic.com/fp/3f7fea1983e609aaaad98f043267f838-full.webp",
+      "https://photos.zillowstatic.com/fp/c3fe50108aab098a0ed22c7a899e642b-full.webp",
+      "https://photos.zillowstatic.com/fp/489b37a7fbf4e997aae6ad36df92fd1c-full.webp",
+      "https://photos.zillowstatic.com/fp/f9fe6d5d7c2f4b31e79e34d2128f228e-full.webp",
+      "https://photos.zillowstatic.com/fp/b1dc6aa7d7035fe888f15f5713257886-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 44,
+        "label": "Walk 4m → 96 St · Q → My office · ~44m"
+      },
+      "gf": {
+        "minutes": 27,
+        "label": "Walk 9m → 96 St · 6 → GF's office · ~27m"
+      }
+    }
+  },
+  {
+    "id": "the-barclay",
+    "name": "The Barclay",
+    "address": "1755 York Ave, New York, NY 10128",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7806,
+    "lng": -73.9448,
+    "priceMin": 4495,
+    "priceMax": 4495,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-barclay/10a",
+    "status": "available",
+    "asOf": "2026-11-24",
+    "note": "#10A renovated large 1BR, available now. Dropped $200.",
+    "highlights": [
+      "Floor plan included",
+      "Full-time doorman",
+      "Renovated kitchen + marble bath",
+      "Gym + rooftop solarium",
+      "Free shuttle to subway",
+      "~7 min walk to 96 St Q"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/a77aac110c864f16d630b1f8c0308d17-full.webp",
+      "https://photos.zillowstatic.com/fp/0622e9b3bed24434ded762361111fb14-full.webp",
+      "https://photos.zillowstatic.com/fp/246d893d3d890fc9d539faf697c3940f-full.webp",
+      "https://photos.zillowstatic.com/fp/4c951e531bb8e8891d35c373cc00ddd0-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 47,
+        "label": "Walk 7m → 96 St · Q → My office · ~47m"
+      },
+      "gf": {
+        "minutes": 30,
+        "label": "Walk 15m → 86 St · 4 → GF's office · ~30m"
+      }
+    }
+  },
+  {
+    "id": "pearl-pine",
+    "name": "Pearl & Pine",
+    "address": "180 Pearl Street, New York, NY 10005",
+    "neighborhood": "FiDi",
+    "lat": 40.706146,
+    "lng": -74.006805,
+    "priceMin": 4715,
+    "priceMax": 4715,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/pearl-pine/6010",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Specific available 1BR #6010 at $4,715. Unit photos + floor plan from StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Unit listing (not building gallery)",
+      "Newly renovated tower",
+      "Pool, hot tub, gym",
+      "Full-time doorman",
+      "In-unit washer/dryer"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/fb2966055773f48a13f0df89d5729f95-full.webp",
+      "https://photos.zillowstatic.com/fp/249e2d1933cee3a0b42630f9c85c2d98-full.webp",
+      "https://photos.zillowstatic.com/fp/b75336eae80136dc2e13a36880befa79-full.webp",
+      "https://photos.zillowstatic.com/fp/bb9511b8c3dc20426ac65c29fba588eb-full.webp",
+      "https://photos.zillowstatic.com/fp/a9881e13876a31f7da953442a3651531-full.webp",
+      "https://photos.zillowstatic.com/fp/982a748fd306d36b827d3b89c06c96a7-full.webp",
+      "https://photos.zillowstatic.com/fp/ff4d2581972a4173b68637748a472b8b-full.webp",
+      "https://photos.zillowstatic.com/fp/d70876a82c205f1d438bc1e270b3d962-full.webp",
+      "https://photos.zillowstatic.com/fp/e2ab584c2104e9c023625c42bfe12cb0-full.webp",
+      "https://photos.zillowstatic.com/fp/9ea597ded73434b7a38049e19ddd4260-full.webp",
+      "https://photos.zillowstatic.com/fp/c6b93b17af9f55e69b42d549137b1c6e-full.webp",
+      "https://photos.zillowstatic.com/fp/5c6fcf33b5f4b248a9acc8773e7d7191-full.webp",
+      "https://photos.zillowstatic.com/fp/6f170141dc1725c10a95f8f6087a6d32-full.webp",
+      "https://photos.zillowstatic.com/fp/dc3f81628d3d8dc80ef24f3facb52619-full.webp",
+      "https://photos.zillowstatic.com/fp/6baa40ef55bee90d13ab6dba9668c0d4-full.webp",
+      "https://photos.zillowstatic.com/fp/f5e01c3cb8c6eea925913cdea10a258f-full.webp",
+      "https://photos.zillowstatic.com/fp/261a6c877406618bdd1d6dbd37705c1c-full.webp",
+      "https://photos.zillowstatic.com/fp/e7ef1d7ee60808db5768c28b2414668e-full.webp",
+      "https://photos.zillowstatic.com/fp/2f787ab56582e6bb14a1bc594111891f-full.webp",
+      "https://photos.zillowstatic.com/fp/70e1d1974cfb6bace29c34a794283ba2-full.webp",
+      "https://photos.zillowstatic.com/fp/3cc12942a9e3340aa40101da9164699f-full.webp",
+      "https://photos.zillowstatic.com/fp/54ab947b36cc7c50541aa6a5bf1fd8cc-full.webp",
+      "https://photos.zillowstatic.com/fp/ecd8b70a8331d1aa09f858071979d8c5-full.webp",
+      "https://photos.zillowstatic.com/fp/def1418b7e17c9edd8c5cf6c7be35dc3-full.webp",
+      "https://photos.zillowstatic.com/fp/67ddbf9256a675385ef348658469195b-full.webp",
+      "https://photos.zillowstatic.com/fp/512fa3e70ce9a128f7a5d0b280ed39c7-full.webp",
+      "https://photos.zillowstatic.com/fp/f57b67a7e669f0705be5e4fdf65665fb-full.webp",
+      "https://photos.zillowstatic.com/fp/2976fb4b28c0e14c30aaf37a8f9fe971-full.webp",
+      "https://photos.zillowstatic.com/fp/76cbd99ef16e8d8201cbc921a87e2b04-full.webp",
+      "https://photos.zillowstatic.com/fp/e0785563d62f3004f7ca2178e4e0d452-full.webp",
+      "https://photos.zillowstatic.com/fp/2a635b036008010ba19b7228ffad865a-full.webp",
+      "https://photos.zillowstatic.com/fp/51dac53684022fbee84897270870a935-full.webp",
+      "https://photos.zillowstatic.com/fp/b2ec7bd3e47cf087d44348856706bfff-full.webp",
+      "https://photos.zillowstatic.com/fp/41ab70cc72cbf0feeac444a825527a7c-full.webp",
+      "https://photos.zillowstatic.com/fp/e3d33374fc2a943d0eb4cb0df97d8c65-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 17,
+        "label": "Walk 3m → Wall St · 2 → My office · ~17m"
+      },
+      "gf": {
+        "minutes": 25,
+        "label": "Walk 7m → Wall St · 5 → GF's office · ~25m"
+      }
+    }
+  },
+  {
+    "id": "20-broad",
+    "name": "Twenty Broad",
+    "address": "20 Broad St, New York, NY 10005",
+    "neighborhood": "FiDi",
+    "lat": 40.7066,
+    "lng": -74.0112,
+    "priceMin": 5006,
+    "priceMax": 5006,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/20-broad-street/2515",
+    "status": "available",
+    "asOf": "2026-11-23",
+    "note": "#2515 (540 ft²), available now. Price dropped twice in Nov.",
+    "highlights": [
+      "Floor plan included",
+      "Doorman + concierge",
+      "In-unit washer/dryer",
+      "Roof deck + gym",
+      "Wall St 2/3 and 4/5 at the door",
+      "Fast 4/5 to both offices"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/ff3ce741d8b15e75107619c81668009c-full.webp",
+      "https://photos.zillowstatic.com/fp/f21c98c4de88a2e577e26f1fbffffc1d-full.webp",
+      "https://photos.zillowstatic.com/fp/932e188f2d135b85434077bfa7aa0794-full.webp",
+      "https://photos.zillowstatic.com/fp/d410c301fac0bec065f188b8f7bce2c5-full.webp",
+      "https://photos.zillowstatic.com/fp/aa1eec56fdb02e08c6389a9dd04a57d2-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 16,
+        "label": "Walk 2m → Wall St · 4 → My office · ~16m"
+      },
+      "gf": {
+        "minutes": 20,
+        "label": "Walk 2m → Wall St · 5 → GF's office · ~20m"
+      }
+    }
+  },
+  {
+    "id": "66-rockwell-place",
+    "name": "66 Rockwell Place",
+    "address": "66 Rockwell Place, Brooklyn, NY 11217",
+    "neighborhood": "Fort Greene",
+    "lat": 40.688,
+    "lng": -73.9796,
+    "priceMin": 4375,
+    "priceMax": 4375,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/66-rockwell-place-brooklyn/22e",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: 12/7/2026. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof",
+      "Elevator"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/238761bf42aed385a7d14dc5b3f04529-full.webp",
+      "https://photos.zillowstatic.com/fp/e2b997389aa51aa713fd66dd776b370c-full.webp",
+      "https://photos.zillowstatic.com/fp/e023f205840deb53ffc0decf6b34d3dc-full.webp",
+      "https://photos.zillowstatic.com/fp/f9b60bbf952dde30e2eeac10ae584f7f-full.webp",
+      "https://photos.zillowstatic.com/fp/05446712f4bda0005403dce7af918c70-full.webp",
+      "https://photos.zillowstatic.com/fp/091db3d8f0d5f3776cd661c2d9b8ec67-full.webp",
+      "https://photos.zillowstatic.com/fp/ce41d42f0e861f78db85ba556e6bbc22-full.webp",
+      "https://photos.zillowstatic.com/fp/2a1211f6885e75265c9bd4c149ee86f8-full.webp",
+      "https://photos.zillowstatic.com/fp/ecca199eb3ca781a1673093f4b2a212c-full.webp",
+      "https://photos.zillowstatic.com/fp/c5c924b19321d8278b0f311b7be8baea-full.webp",
+      "https://photos.zillowstatic.com/fp/f1ec39be681d7e441cd0108bd76af093-full.webp",
+      "https://photos.zillowstatic.com/fp/b797948e0ba484eb136ef8829106f7e9-full.webp",
+      "https://photos.zillowstatic.com/fp/bb9e7d97f20eaeaaf2e8d3e74a62387d-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 3,
+        "label": "Walk 3 min"
+      },
+      "gf": {
+        "minutes": 28,
+        "label": "Walk 1m → Nevins St · 5 → GF's office · ~28m"
+      }
+    }
+  },
+  {
+    "id": "475-clermont",
+    "name": "475 Clermont",
+    "address": "475 Clermont Avenue, Brooklyn, NY 11238",
+    "neighborhood": "Fort Greene",
+    "lat": 40.6838,
+    "lng": -73.9688,
+    "priceMin": 5060,
+    "priceMax": 5060,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/475-clermont/0307",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/f725848b0997914f88b108963ee2091e-full.webp",
+      "https://photos.zillowstatic.com/fp/b8b9de06204894564302d774f22e5a61-full.webp",
+      "https://photos.zillowstatic.com/fp/65c6eebbbeae52f7cc8e9ef5344ad17d-full.webp",
+      "https://photos.zillowstatic.com/fp/5fe7c463fe8f8dc91605e6d56804855f-full.webp",
+      "https://photos.zillowstatic.com/fp/2e9acbb9d5038dc5303568ff1e328b54-full.webp",
+      "https://photos.zillowstatic.com/fp/58b23ed3a8222dc9e1d5ceda1cab2d1f-full.webp",
+      "https://photos.zillowstatic.com/fp/c8071b8340f41a606ac5ab6301f6072f-full.webp",
+      "https://photos.zillowstatic.com/fp/ccc3cbf7f06aa7565e54b663ba54717c-full.webp",
+      "https://photos.zillowstatic.com/fp/1f494f3b39a14c617937a97d5443ea15-full.webp",
+      "https://photos.zillowstatic.com/fp/477d5d7eec49527db2790b83f26da48b-full.webp",
+      "https://photos.zillowstatic.com/fp/d151bad57f106ee3020e39750e92fd30-full.webp",
+      "https://photos.zillowstatic.com/fp/d13a4881bf78b90e61ac42fff7105970-full.webp",
+      "https://photos.zillowstatic.com/fp/8e3ba56057cf74922ed5b28aa0e7f1a9-full.webp",
+      "https://photos.zillowstatic.com/fp/35ede1bb641a49abd88a621dcfcf4afd-full.webp",
+      "https://photos.zillowstatic.com/fp/062572a2b73f0e0e31af6f596c462b2c-full.webp",
+      "https://photos.zillowstatic.com/fp/2ea9829344b1989cf1b74737780d9df7-full.webp",
+      "https://photos.zillowstatic.com/fp/ea5129fa29676365a9a738f2c5e81d5f-full.webp",
+      "https://photos.zillowstatic.com/fp/7a24de4f0fe9a9500a32faa797d4e660-full.webp",
+      "https://photos.zillowstatic.com/fp/ffa406c64ed5e098a6092ed4578b1c36-full.webp",
+      "https://photos.zillowstatic.com/fp/b89ef7ce60d83d2f680be5231a7c866e-full.webp",
+      "https://photos.zillowstatic.com/fp/63b3bf023210acf96696d2e1d4c0a66a-full.webp",
+      "https://photos.zillowstatic.com/fp/ec873164ad0ad0f62bdb2522abeb70cc-full.webp",
+      "https://photos.zillowstatic.com/fp/c5d30369de018caa38f2da2cca87a513-full.webp",
+      "https://photos.zillowstatic.com/fp/40fdf2135f987333be85c213562d2323-full.webp",
+      "https://photos.zillowstatic.com/fp/c088360084cd5513ded95c027c026545-full.webp",
+      "https://photos.zillowstatic.com/fp/a8f024931edb4537233899829e49ff66-full.webp",
+      "https://photos.zillowstatic.com/fp/bd68d2d254926bfde57caccb23c2bdaf-full.webp",
+      "https://photos.zillowstatic.com/fp/1b2295f26d74ab0897549c9c53dca709-full.webp",
+      "https://photos.zillowstatic.com/fp/272d72f603d30e73863ef1e587ed3353-full.webp",
+      "https://photos.zillowstatic.com/fp/6cef06b7f321b7b683915e204cf3d056-full.webp",
+      "https://photos.zillowstatic.com/fp/7579cd10b1a454c93997dbbec19850ca-full.webp",
+      "https://photos.zillowstatic.com/fp/4f96004954fd49b21c3374612102a5ec-full.webp",
+      "https://photos.zillowstatic.com/fp/4cd7730144072de991828370b8c08e63-full.webp",
+      "https://photos.zillowstatic.com/fp/9d642b2093ce9acbe2cfac558937d2e0-full.webp",
+      "https://photos.zillowstatic.com/fp/a9bbd97cd5e2200019065866a0393390-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 17,
+        "label": "Walk 17 min"
+      },
+      "gf": {
+        "minutes": 40,
+        "label": "Walk 12m → Atlantic Av-Barclays Ctr · 5 → GF's office · ~40m"
+      }
+    }
+  },
+  {
+    "id": "the-rocklyn",
+    "name": "The Rocklyn",
+    "address": "20 Rockwell Place, Brooklyn, NY 11201",
+    "neighborhood": "Fort Greene",
+    "lat": 40.68865,
+    "lng": -73.9794,
+    "priceMin": 4299,
+    "priceMax": 4299,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-rocklyn/1518n",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/5edb420d2e735257017cd5f5d88f8663-full.webp",
+      "https://photos.zillowstatic.com/fp/00cb27809afa0b245930aeca666d5e61-full.webp",
+      "https://photos.zillowstatic.com/fp/03c81742e64b8740e029e045f2954352-full.webp",
+      "https://photos.zillowstatic.com/fp/eedaf3cb634726d3e618e295a02eaa6d-full.webp",
+      "https://photos.zillowstatic.com/fp/da8c73372eb4c208f0a6ed77d8712c82-full.webp",
+      "https://photos.zillowstatic.com/fp/9b4603b56e9a194e74fd1c4243b694b8-full.webp",
+      "https://photos.zillowstatic.com/fp/4733542305b0f4a0bca03ae7e0410f82-full.webp",
+      "https://photos.zillowstatic.com/fp/965dd0d20f6c5629cc5a0cb3789ad769-full.webp",
+      "https://photos.zillowstatic.com/fp/b9f3c36a33ec11d272291f2e3d3b7d03-full.webp",
+      "https://photos.zillowstatic.com/fp/2470d18d14610fb3315cbae86fad9213-full.webp",
+      "https://photos.zillowstatic.com/fp/8983dfbeec99fd50c76c793dadf8f746-full.webp",
+      "https://photos.zillowstatic.com/fp/4954cbb1c7724bd469579ae31ac2245c-full.webp",
+      "https://photos.zillowstatic.com/fp/b4088eadd5ea2a69c2dddfcd4b881eaf-full.webp",
+      "https://photos.zillowstatic.com/fp/bbf55458d5b5acb0f8add9f1d5cd8dfd-full.webp",
+      "https://photos.zillowstatic.com/fp/e57b969136603017a2a626bf79e1127a-full.webp",
+      "https://photos.zillowstatic.com/fp/0974c89c8842efcb7682f09202c62dba-full.webp",
+      "https://photos.zillowstatic.com/fp/20875773c2ebe39f478a1697db7ffb57-full.webp",
+      "https://photos.zillowstatic.com/fp/4f8f4d81bc06d6bc9e9a9953b2f55d4a-full.webp",
+      "https://photos.zillowstatic.com/fp/612b053a857d7b9ef3116417f87f8715-full.webp",
+      "https://photos.zillowstatic.com/fp/764e4e1a7e86c25b64b381ff4f48e679-full.webp",
+      "https://photos.zillowstatic.com/fp/c2d87c8abb04d6fad4fdf0535cd7b9ed-full.webp",
+      "https://photos.zillowstatic.com/fp/27750351d3320b9bc52191efbc229566-full.webp",
+      "https://photos.zillowstatic.com/fp/438ab6786c4ea585cb3b3aeac8915ff9-full.webp",
+      "https://photos.zillowstatic.com/fp/c44243d6c9f27a7322ca324a2fa92f66-full.webp",
+      "https://photos.zillowstatic.com/fp/dbed5c5d2930ccc5fdad6279717cf906-full.webp",
+      "https://photos.zillowstatic.com/fp/7e238b480d0d7da53e504814c2faae14-full.webp",
+      "https://photos.zillowstatic.com/fp/45f4bad50a53a39276057d139312c352-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 4,
+        "label": "Walk 2m past Nevins St → My office · ~4m"
+      },
+      "gf": {
+        "minutes": 29,
+        "label": "Walk 2m → Nevins St · 5 → GF's office · ~29m"
+      }
+    }
+  },
+  {
+    "id": "474-henry-street",
+    "name": "474 Henry Street",
+    "address": "474 Henry Street, Brooklyn, NY 11231",
+    "neighborhood": "Cobble Hill",
+    "lat": 40.685253,
+    "lng": -73.999146,
+    "priceMin": 4800,
+    "priceMax": 4800,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/474-henry-street-brooklyn/3",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/13f965c937240caf54de79e434915d8e-full.webp",
+      "https://photos.zillowstatic.com/fp/da5b05830246b2e603d72a2a18981263-full.webp",
+      "https://photos.zillowstatic.com/fp/ffdb1f2e3dd66650769079330c7e5b4f-full.webp",
+      "https://photos.zillowstatic.com/fp/6b50d170dde115efd74daf458332b934-full.webp",
+      "https://photos.zillowstatic.com/fp/8ba9c7a5f535ebd3ee1d2f283aebcfc3-full.webp",
+      "https://photos.zillowstatic.com/fp/92b6a4c298084940a28a5ef536a2c0a9-full.webp",
+      "https://photos.zillowstatic.com/fp/de322791a4157cac5fa218291556b052-full.webp",
+      "https://photos.zillowstatic.com/fp/22a60991784fb05e42f9e34c5d026423-full.webp",
+      "https://photos.zillowstatic.com/fp/a526e2eb7eabfac1799bf70414c2ebf5-full.webp",
+      "https://photos.zillowstatic.com/fp/bcb6885411f4eeb0b8ee5cd4d8747ff7-full.webp",
+      "https://photos.zillowstatic.com/fp/49ce7efcdbc4a5a7d23bae737ad34708-full.webp",
+      "https://photos.zillowstatic.com/fp/95af7dc6f0aaee8d57e27d0d89f9939e-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 23,
+        "label": "Walk 11m → Bergen St · G → My office · ~23m"
+      },
+      "gf": {
+        "minutes": 43,
+        "label": "Walk 18m → Borough Hall · 4 → GF's office · ~43m"
+      }
+    }
+  },
+  {
+    "id": "the-julian",
+    "name": "The Juliän",
+    "address": "19 Wyckoff Street, Brooklyn, NY 11201",
+    "neighborhood": "Cobble Hill",
+    "lat": 40.687035,
+    "lng": -73.992775,
+    "priceMin": 3850,
+    "priceMax": 4200,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-julian/3a",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$3,850 (base $4,200). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/794ec2f6f20a08148301f9aa82e9daec-full.webp",
+      "https://photos.zillowstatic.com/fp/f5a7f4253d6a02f86d01c573131bd032-full.webp",
+      "https://photos.zillowstatic.com/fp/74d4ce35e4c4b0301a0b091db5ae6611-full.webp",
+      "https://photos.zillowstatic.com/fp/58b5729dae2efbbdcffd18ce429d0c2c-full.webp",
+      "https://photos.zillowstatic.com/fp/d6d78c5ce77029417962dd83c27922d3-full.webp",
+      "https://photos.zillowstatic.com/fp/12ad58487f895ea0dead258bfacad1f1-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 15,
+        "label": "Walk 3m → Bergen St · G → My office · ~15m"
+      },
+      "gf": {
+        "minutes": 35,
+        "label": "Walk 10m → Borough Hall · 4 → GF's office · ~35m"
+      }
+    }
+  },
+  {
+    "id": "45-garnet-street",
+    "name": "45 Garnet Street",
+    "address": "45 Garnet Street, Brooklyn, NY 11231",
+    "neighborhood": "Carroll Gardens",
+    "lat": 40.674477,
+    "lng": -73.998604,
+    "priceMin": 4900,
+    "priceMax": 4900,
+    "beds": 1,
+    "baths": 1.5,
+    "streetEasyUrl": "https://streeteasy.com/building/45-garnet-street-brooklyn/1b",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Elevator",
+      "1,288 ft²"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/8981dfc01e49836b146980b09a8a7369-full.webp",
+      "https://photos.zillowstatic.com/fp/e88d6c1d8097646af31bd8a27c648a7d-full.webp",
+      "https://photos.zillowstatic.com/fp/85030581bbebef5193fcdb71505f4147-full.webp",
+      "https://photos.zillowstatic.com/fp/908743343a642272d7972f6261e09061-full.webp",
+      "https://photos.zillowstatic.com/fp/769be752cb7808edf73b9e1f007c98d5-full.webp",
+      "https://photos.zillowstatic.com/fp/8f616312ec6ba635ad3d476394284b81-full.webp",
+      "https://photos.zillowstatic.com/fp/407dbedc450f3452b17079e1c6c9b635-full.webp",
+      "https://photos.zillowstatic.com/fp/8107c0e05791a3e5461803b888846368-full.webp",
+      "https://photos.zillowstatic.com/fp/53ad364680b3b878045dfd1d7b67deab-full.webp",
+      "https://photos.zillowstatic.com/fp/f1eb298c7989111909e02423e10428b7-full.webp",
+      "https://photos.zillowstatic.com/fp/9675377f5290865c4c8e2b22317edae5-full.webp",
+      "https://photos.zillowstatic.com/fp/d39fb06296b51a168bf2406c447b84ae-full.webp",
+      "https://photos.zillowstatic.com/fp/807fc6246f6dee5a4694ec629975e583-full.webp",
+      "https://photos.zillowstatic.com/fp/ccf249c27506874f000706191d63ec21-full.webp",
+      "https://photos.zillowstatic.com/fp/bcca76a1398420dc163ba0d2e0b2654e-full.webp",
+      "https://photos.zillowstatic.com/fp/f3edc55044f4554c0252d8f7a731b6b8-full.webp",
+      "https://photos.zillowstatic.com/fp/3a57269251b808d0687b677f8103f167-full.webp",
+      "https://photos.zillowstatic.com/fp/754169198fdd06d0768a67a579e37fbf-full.webp",
+      "https://photos.zillowstatic.com/fp/e241ca2078c47f2db33dce3c350de65b-full.webp",
+      "https://photos.zillowstatic.com/fp/b2f1a10e4fe509230cedc14f323b0c07-full.webp",
+      "https://photos.zillowstatic.com/fp/960374172e1e3750f97ad29284864cca-full.webp",
+      "https://photos.zillowstatic.com/fp/6bfc5040980c524bbec1e5e98f8d26d1-full.webp",
+      "https://photos.zillowstatic.com/fp/032596d04e0b0237cc83df46a7084687-full.webp",
+      "https://photos.zillowstatic.com/fp/2689670357dec369ad59be2637385b29-full.webp",
+      "https://photos.zillowstatic.com/fp/149a62cd8d4a904d2aa39c881f8e8f6a-full.webp",
+      "https://photos.zillowstatic.com/fp/8e1b43b404e0324b9ab66b02f1505312-full.webp",
+      "https://photos.zillowstatic.com/fp/827290f0f592f3ae6382b3610cd4a956-full.webp",
+      "https://photos.zillowstatic.com/fp/f930489d679bba96bbbf9da648106645-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 21,
+        "label": "Walk 4m → Smith-9 Sts · G → My office · ~21m"
+      },
+      "gf": {
+        "minutes": 44,
+        "label": "Walk 4m → Smith-9 Sts · F (+1 transfer) → GF's office · ~44m"
+      }
+    }
+  },
+  {
+    "id": "445-court-street",
+    "name": "445 Court Street",
+    "address": "445 Court Street, Brooklyn, NY 11231",
+    "neighborhood": "Carroll Gardens",
+    "lat": 40.678017,
+    "lng": -73.99768,
+    "priceMin": 4275,
+    "priceMax": 5400,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/445-court-street-brooklyn/4",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$4,275 (base $5,400). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/2c8b0ea572ea59179152f62fc83c73a2-full.webp",
+      "https://photos.zillowstatic.com/fp/f26bd63a3dd44e034f36be6a15e46e3e-full.webp",
+      "https://photos.zillowstatic.com/fp/aa64cef93728e8175ccb64ae079ebf6e-full.webp",
+      "https://photos.zillowstatic.com/fp/3fce74b16f2d69184b2723d9b4ed3af0-full.webp",
+      "https://photos.zillowstatic.com/fp/bddc7d023e1c6f981a2839f00b4c3111-full.webp",
+      "https://photos.zillowstatic.com/fp/659165b400276fa82a87fd082457f27c-full.webp",
+      "https://photos.zillowstatic.com/fp/363e8ace5e4e354cc19340724e184f0a-full.webp",
+      "https://photos.zillowstatic.com/fp/fac43fbd5195a8b375c0d70a24fc3633-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 19,
+        "label": "Walk 5m → Carroll St · G → My office · ~19m"
+      },
+      "gf": {
+        "minutes": 42,
+        "label": "Walk 5m → Carroll St · F (+1 transfer) → GF's office · ~42m"
+      }
+    }
+  },
+  {
+    "id": "414a-clinton-street",
+    "name": "414A Clinton Street",
+    "address": "414A Clinton Street, Brooklyn, NY 11231",
+    "neighborhood": "Carroll Gardens",
+    "lat": 40.68254,
+    "lng": -73.99835,
+    "priceMin": 4200,
+    "priceMax": 4200,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/414a-clinton-street-brooklyn/2",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Outdoor / roof",
+      "750 ft²"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/9ac4100cfd2ddcb21aa711b5c541bc30-full.webp",
+      "https://photos.zillowstatic.com/fp/6e17c9bcc713c56b5402803aced9022a-full.webp",
+      "https://photos.zillowstatic.com/fp/3d720be0ebf95b8f71a7dfcbd7c6e290-full.webp",
+      "https://photos.zillowstatic.com/fp/3bbfe50026a66507ecabd1ada9f601f6-full.webp",
+      "https://photos.zillowstatic.com/fp/a32c762d7a3e2aba6ac40bbcd3d58f60-full.webp",
+      "https://photos.zillowstatic.com/fp/1e1c378fa3a455d0042c8d04b2fb2759-full.webp",
+      "https://photos.zillowstatic.com/fp/6ace4003c34e1b2d5f939bb269c04c14-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 20,
+        "label": "Walk 6m → Carroll St · G → My office · ~20m"
+      },
+      "gf": {
+        "minutes": 43,
+        "label": "Walk 6m → Carroll St · F (+1 transfer) → GF's office · ~43m"
+      }
+    }
+  },
+  {
+    "id": "4-1-place",
+    "name": "4 1st Place",
+    "address": "4 1st Place, Brooklyn, NY 11231",
+    "neighborhood": "Carroll Gardens",
+    "lat": 40.681087,
+    "lng": -74.00066,
+    "priceMin": 4500,
+    "priceMax": 4500,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/4-1-place-brooklyn/2",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: 12/1/2026. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/54728c9d6c0317afa9ad8dbf3d499588-full.webp",
+      "https://photos.zillowstatic.com/fp/bef583ca55dfa9daa973cf1d2fd2b7a9-full.webp",
+      "https://photos.zillowstatic.com/fp/3fdc8a3c2526a1ee34351d908a013c0b-full.webp",
+      "https://photos.zillowstatic.com/fp/69eda5a264a0334ab7512427fd57306e-full.webp",
+      "https://photos.zillowstatic.com/fp/7591e7f9ce8112e25029a7187c6a857f-full.webp",
+      "https://photos.zillowstatic.com/fp/e4b520c6473e6e5f86389b4b21cf8897-full.webp",
+      "https://photos.zillowstatic.com/fp/552b892a0c78028c2fa49caefaf37b59-full.webp",
+      "https://photos.zillowstatic.com/fp/68d8244c1f944b0b86201d25ec1b4e79-full.webp",
+      "https://photos.zillowstatic.com/fp/9173fcab88da69620b7c08476d1fec9d-full.webp",
+      "https://photos.zillowstatic.com/fp/13f0aea1fb7c6b18bd6e3eee037d82f7-full.webp",
+      "https://photos.zillowstatic.com/fp/2dd17c3eaf6d3102e442b5098ec2b92f-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 22,
+        "label": "Walk 8m → Carroll St · G → My office · ~22m"
+      },
+      "gf": {
+        "minutes": 45,
+        "label": "Walk 8m → Carroll St · F (+1 transfer) → GF's office · ~45m"
+      }
+    }
+  },
+  {
+    "id": "dwtn-67-prince-street",
+    "name": "DWTN",
+    "address": "67 Prince Street, Brooklyn, NY 11201",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.69551,
+    "lng": -73.98219,
+    "priceMin": 3880,
+    "priceMax": 4850,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/dwtn-67-prince-street-brooklyn/2310",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$3,880 (base $4,850). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/9540eb37ce1955a91cc470979b749326-full.webp",
+      "https://photos.zillowstatic.com/fp/2d165d3fd5621ec717330e03feb4011a-full.webp",
+      "https://photos.zillowstatic.com/fp/c6e68e3efdd1fda7a5abe27caf257d9a-full.webp",
+      "https://photos.zillowstatic.com/fp/e3635936c9e3d28ed718c2eadd853684-full.webp",
+      "https://photos.zillowstatic.com/fp/4259a51d7674849718571ff190751c73-full.webp",
+      "https://photos.zillowstatic.com/fp/b1f25f074466fb5f81592b01f2715bb8-full.webp",
+      "https://photos.zillowstatic.com/fp/30e66130755d915f7d0b3e45d5d73170-full.webp",
+      "https://photos.zillowstatic.com/fp/58893cdfab0d8f02a4e58d8ff7472d7a-full.webp",
+      "https://photos.zillowstatic.com/fp/1ddafa05532b58c06fe2f3d3a4cb893a-full.webp",
+      "https://photos.zillowstatic.com/fp/d4e6af21a12d2ce1d37837423b2493d6-full.webp",
+      "https://photos.zillowstatic.com/fp/05724b53515345f869b932946d254ea4-full.webp",
+      "https://photos.zillowstatic.com/fp/6cdd2b09ec152e07e6424e3894ca6e2d-full.webp",
+      "https://photos.zillowstatic.com/fp/f3d971dfd1f4261d8bef9d7aff493958-full.webp",
+      "https://photos.zillowstatic.com/fp/315cc08c67e01410ef2de200f86db1fe-full.webp",
+      "https://photos.zillowstatic.com/fp/0f923b4a5aaee0a8f320ed8b5f8d52b4-full.webp",
+      "https://photos.zillowstatic.com/fp/c8aae1a5e0f059685efb0e8e246138ba-full.webp",
+      "https://photos.zillowstatic.com/fp/48be2469f52b7b64bd06a41908850d72-full.webp",
+      "https://photos.zillowstatic.com/fp/d4fc3b4b3c924d0adfe6c808779bdf42-full.webp",
+      "https://photos.zillowstatic.com/fp/e20e39d755037fa692a7be1dec85dd94-full.webp",
+      "https://photos.zillowstatic.com/fp/7f4f5f003c9e637ad48fb5b92cb41129-full.webp",
+      "https://photos.zillowstatic.com/fp/776668a04b52bc4d991b7c31c62da0bd-full.webp",
+      "https://photos.zillowstatic.com/fp/f10ecbe3ef60c77bc28e222e6a92b84e-full.webp",
+      "https://photos.zillowstatic.com/fp/172608ad3c4160910c97af8ddf31020d-full.webp",
+      "https://photos.zillowstatic.com/fp/ae75fbaf4734f912a4492ced28c56892-full.webp",
+      "https://photos.zillowstatic.com/fp/4a5b0945418f7534962e827ad7b16b7d-full.webp",
+      "https://photos.zillowstatic.com/fp/1180d1e91651e7c2faa8febd6f6b0212-full.webp",
+      "https://photos.zillowstatic.com/fp/e01017914786160be05c856eb9df7689-full.webp",
+      "https://photos.zillowstatic.com/fp/6f67308a77ce7759c95900c782427c41-full.webp",
+      "https://photos.zillowstatic.com/fp/11ed3bc170e29f86af048b5d6c38bf5d-full.webp",
+      "https://photos.zillowstatic.com/fp/2fbb9d7934a8be0cedde0f3744ec2a1c-full.webp",
+      "https://photos.zillowstatic.com/fp/849c86121dca323bdc03fc5abc9cb3a0-full.webp",
+      "https://photos.zillowstatic.com/fp/5ca4b8f20e84baa5dcec7b53a723f7c4-full.webp",
+      "https://photos.zillowstatic.com/fp/0d9fbb6b6705f050030737bfe30d35be-full.webp",
+      "https://photos.zillowstatic.com/fp/df042a0dee07159c3477cc791dd44e46-full.webp",
+      "https://photos.zillowstatic.com/fp/ce456fd33167f06393b9a0a949df5ed9-full.webp",
+      "https://photos.zillowstatic.com/fp/ed16ae1105392f8deb108cd4bc1eeca4-full.webp",
+      "https://photos.zillowstatic.com/fp/6141d84bd34b04f3d0bb5f4e53fdeb37-full.webp",
+      "https://photos.zillowstatic.com/fp/dc2c71d382d3a0e2c16c5e9cfd7b55e0-full.webp",
+      "https://photos.zillowstatic.com/fp/75bcf9ca191cd9aec754150e188653e5-full.webp",
+      "https://photos.zillowstatic.com/fp/c030d3282305ef102c0054edc84979a2-full.webp",
+      "https://photos.zillowstatic.com/fp/92afe509db49d1badd50d4301b938a6c-full.webp",
+      "https://photos.zillowstatic.com/fp/ac93aaca6b4bca4b37f4bdf0b7b5c3d0-full.webp",
+      "https://photos.zillowstatic.com/fp/572eebd633a74402b8969037badfa367-full.webp",
+      "https://photos.zillowstatic.com/fp/fa2d395da7e404aba0f53136b144e5e3-full.webp",
+      "https://photos.zillowstatic.com/fp/5ea759a5b0a827177c77c4c482972ee5-full.webp",
+      "https://photos.zillowstatic.com/fp/5072a2981f120be008f2a6a8237fd905-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 15,
+        "label": "Walk 15 min"
+      },
+      "gf": {
+        "minutes": 37,
+        "label": "Walk 12m → Borough Hall · 4 → GF's office · ~37m"
+      }
+    }
+  },
+  {
+    "id": "505-state-street",
+    "name": "505 State Street",
+    "address": "505 State Street, Brooklyn, NY 11217",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.68554,
+    "lng": -73.97882,
+    "priceMin": 4595,
+    "priceMax": 4595,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/505-state-street-brooklyn/27g",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/033e484b8871ff9022536894a85db8c5-full.webp",
+      "https://photos.zillowstatic.com/fp/b601cba6f02c160b5b57ad336007ca12-full.webp",
+      "https://photos.zillowstatic.com/fp/6d700771fd3b8a4d5b32f3b2f0668a97-full.webp",
+      "https://photos.zillowstatic.com/fp/7d1bf7ce1d32d2b4c44ce9be8026e683-full.webp",
+      "https://photos.zillowstatic.com/fp/5e0bb074ae89b4f00ea4dbf30bc701cc-full.webp",
+      "https://photos.zillowstatic.com/fp/5687490260009ac264d63204a0c85d9c-full.webp",
+      "https://photos.zillowstatic.com/fp/a47026907cacb0ef6904e7a6813bbda6-full.webp",
+      "https://photos.zillowstatic.com/fp/b04d8b0d71b192ef117df47f9994f264-full.webp",
+      "https://photos.zillowstatic.com/fp/1dfd0c4a1b227466547260f54f16252d-full.webp",
+      "https://photos.zillowstatic.com/fp/6c423151d5fe21c174868e8fe3b59d0b-full.webp",
+      "https://photos.zillowstatic.com/fp/9721057f7b1339b88a7f080b7e0eb0f6-full.webp",
+      "https://photos.zillowstatic.com/fp/4e0422ec646902de8c89b969aaf434a9-full.webp",
+      "https://photos.zillowstatic.com/fp/98bd9f313fb3aed4b22e431fc0f3f505-full.webp",
+      "https://photos.zillowstatic.com/fp/5ddbb361c37eda20c2ffcb5c4b933743-full.webp",
+      "https://photos.zillowstatic.com/fp/31f1dc01442fe9812b85c0c78c27370f-full.webp",
+      "https://photos.zillowstatic.com/fp/16e017317ab61a8af44f9e5e582ead18-full.webp",
+      "https://photos.zillowstatic.com/fp/20beebd67a58f4aecaaa2789521c9aed-full.webp",
+      "https://photos.zillowstatic.com/fp/208895889f727b2b9511cfad1f62a733-full.webp",
+      "https://photos.zillowstatic.com/fp/bb61143379ecd396d96efb329d7dd9c5-full.webp",
+      "https://photos.zillowstatic.com/fp/e35426b6e3d3a4cc004a258996599124-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 4,
+        "label": "Walk 4 min"
+      },
+      "gf": {
+        "minutes": 31,
+        "label": "Walk 3m → Atlantic Av-Barclays Ctr · 5 → GF's office · ~31m"
+      }
+    }
+  },
+  {
+    "id": "60-duffield-street",
+    "name": "60 Duffield Street",
+    "address": "60 Duffield Street, Brooklyn, NY 11201",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.6965,
+    "lng": -73.9845,
+    "priceMin": 4014,
+    "priceMax": 4250,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/60-duffield-street/8f",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$4,014 (base $4,250). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/9044cda375325e279099cc0a177e7235-full.webp",
+      "https://photos.zillowstatic.com/fp/f5b5d9710c42f821378ff1cb80bbed9d-full.webp",
+      "https://photos.zillowstatic.com/fp/a311dcbb03b160e076973aef928b9a1f-full.webp",
+      "https://photos.zillowstatic.com/fp/924acb6bd9ad3983f4a2b03fb0b65423-full.webp",
+      "https://photos.zillowstatic.com/fp/11720cd0b5c47fc624f3884013fcbcc7-full.webp",
+      "https://photos.zillowstatic.com/fp/e59f72309cd774f6c01135a73242775c-full.webp",
+      "https://photos.zillowstatic.com/fp/6d3b07566214d89b9c5651778bbc3d92-full.webp",
+      "https://photos.zillowstatic.com/fp/ca24f384d76fc9e137b616aa654cedef-full.webp",
+      "https://photos.zillowstatic.com/fp/78422362f1ff8c1a0e2769d70643447b-full.webp",
+      "https://photos.zillowstatic.com/fp/fb15f350da13680dea5616969c89c3f4-full.webp",
+      "https://photos.zillowstatic.com/fp/a822bbcf99cf85958c7a07c025358e6d-full.webp",
+      "https://photos.zillowstatic.com/fp/e8bbfffe4ea5bf38b394b3a7de7fd881-full.webp",
+      "https://photos.zillowstatic.com/fp/7ee3b73c39a07055c815145aac71e8de-full.webp",
+      "https://photos.zillowstatic.com/fp/c8055d81f874decd79eb74311354c8b2-full.webp",
+      "https://photos.zillowstatic.com/fp/3f4709743e42a77a4946af438bfcbd82-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 18,
+        "label": "Walk 16m past Nevins St → My office · ~18m"
+      },
+      "gf": {
+        "minutes": 36,
+        "label": "Walk 11m → Borough Hall · 4 → GF's office · ~36m"
+      }
+    }
+  },
+  {
+    "id": "the-fleet-106-fleet-place",
+    "name": "The Fleet",
+    "address": "106 Fleet Place, Brooklyn, NY 11201",
+    "neighborhood": "Downtown Brooklyn",
+    "lat": 40.69251,
+    "lng": -73.98202,
+    "priceMin": 4116,
+    "priceMax": 4600,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-fleet-106-fleet-place/12n",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$4,116 (base $4,600). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/25d2a3889a94cd65ff4e5f79ed953eae-full.webp",
+      "https://photos.zillowstatic.com/fp/647e7a58790d2babac97c7b3da9c0006-full.webp",
+      "https://photos.zillowstatic.com/fp/0a5d7c7e8daf1f5f201da0f0ad01d78c-full.webp",
+      "https://photos.zillowstatic.com/fp/1f3ef659dc1194355e30887a4dec1730-full.webp",
+      "https://photos.zillowstatic.com/fp/2d5a4f48c4d25e2ff487d0c7e780c308-full.webp",
+      "https://photos.zillowstatic.com/fp/c554c7d6bce315f776ed642b158781ae-full.webp",
+      "https://photos.zillowstatic.com/fp/1420c2bad1624afdd9c53f1265eb531f-full.webp",
+      "https://photos.zillowstatic.com/fp/876d570fd9219930a2b1ed233f751d31-full.webp",
+      "https://photos.zillowstatic.com/fp/21c5188903afcbed413bca6dc471a26b-full.webp",
+      "https://photos.zillowstatic.com/fp/b00e44ede955c9c25198b6c8eba296a1-full.webp",
+      "https://photos.zillowstatic.com/fp/b77f255cb373b068eed8377088744d41-full.webp",
+      "https://photos.zillowstatic.com/fp/aee6488f808f0ae6fb44aa5a78b42c2d-full.webp",
+      "https://photos.zillowstatic.com/fp/bf34bf802cf5a5d84ed4d169f52801c6-full.webp",
+      "https://photos.zillowstatic.com/fp/39acc3b824405599179d5b4fa35cd2f4-full.webp",
+      "https://photos.zillowstatic.com/fp/6f3161d0e0f55d653066d21258a4ed25-full.webp",
+      "https://photos.zillowstatic.com/fp/3c09990588a3d99df1929fe01f5cc266-full.webp",
+      "https://photos.zillowstatic.com/fp/aefacc93ff964e77e9a22a78075fd417-full.webp",
+      "https://photos.zillowstatic.com/fp/2d611b9ba9544493315cb2414c8d4f0f-full.webp",
+      "https://photos.zillowstatic.com/fp/f0486ba065f9b4fd9fe9582400280a28-full.webp",
+      "https://photos.zillowstatic.com/fp/93da41b4725576f98d3ee6d8a829a9e8-full.webp",
+      "https://photos.zillowstatic.com/fp/ed3bddcf77ecc5fa450f385ecb1b6fc8-full.webp",
+      "https://photos.zillowstatic.com/fp/a02d36cdd288b415b557fb990a2549fe-full.webp",
+      "https://photos.zillowstatic.com/fp/a855927fdcc4fe4139df5c501ffcdff9-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 10,
+        "label": "Walk 8m past Nevins St → My office · ~10m"
+      },
+      "gf": {
+        "minutes": 35,
+        "label": "Walk 8m → Nevins St · 5 → GF's office · ~35m"
+      }
+    }
+  },
+  {
+    "id": "420-kent-avenue",
+    "name": "420 Kent Avenue",
+    "address": "420 Kent Avenue, Brooklyn, NY 11249",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7099,
+    "lng": -73.9691,
+    "priceMin": 4883,
+    "priceMax": 4883,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/420-kent-avenue-brooklyn/1809",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Gallery includes 1 floor plan(s). Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Elevator"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/2448a428d6ef5580d044dea754de0883-full.webp",
+      "https://photos.zillowstatic.com/fp/cbb6ed377f0e22e7fa9bd8e2fbe543fa-full.webp",
+      "https://photos.zillowstatic.com/fp/52972904029cc7191c4c0de7159ca741-full.webp",
+      "https://photos.zillowstatic.com/fp/e89ce0bc55af6328f68f0bb6255097da-full.webp",
+      "https://photos.zillowstatic.com/fp/f9fb931ecba8214f7f850fce321574b6-full.webp",
+      "https://photos.zillowstatic.com/fp/755dc093c242090e487c8d6ec00ed6eb-full.webp",
+      "https://photos.zillowstatic.com/fp/9a187aa09840f6ccb7df7e844f5f5b58-full.webp",
+      "https://photos.zillowstatic.com/fp/8dd07273763fe831cd6e94d46f027963-full.webp",
+      "https://photos.zillowstatic.com/fp/cb23fa689e1709a63559ea2e79199655-full.webp",
+      "https://photos.zillowstatic.com/fp/f4abecdf2b656975fdd707b8294932a8-full.webp",
+      "https://photos.zillowstatic.com/fp/a36cd26cb90c39aee33a0ff6582e3991-full.webp",
+      "https://photos.zillowstatic.com/fp/1fcbf9cf27c06f49ca792781aa4413ab-full.webp",
+      "https://photos.zillowstatic.com/fp/de154ce3b3c399260f5309b73d5e9764-full.webp",
+      "https://photos.zillowstatic.com/fp/73512f58f603a7718d2da95f0f6e5203-full.webp",
+      "https://photos.zillowstatic.com/fp/982e6fcee3bb0b00cab1a8ed9cc59836-full.webp",
+      "https://photos.zillowstatic.com/fp/ecc089b98879aaf3c1d15da0ca8ead97-full.webp",
+      "https://photos.zillowstatic.com/fp/b347d3553a041b392daaf4ad7f6b46be-full.webp",
+      "https://photos.zillowstatic.com/fp/c3a83a00b2e5cc3ef7eee7588116a960-full.webp",
+      "https://photos.zillowstatic.com/fp/006a4b13b76f0c45061319d6d7d70671-full.webp",
+      "https://photos.zillowstatic.com/fp/ab487517d858a134f32061f3e6638fcd-full.webp",
+      "https://photos.zillowstatic.com/fp/67d1a7c660d1bbad9c0a22b4668f756d-full.webp",
+      "https://photos.zillowstatic.com/fp/152c443ccd23745cb9c2bad91a2421e7-full.webp",
+      "https://photos.zillowstatic.com/fp/e0aced920d2002f025d2f44637b34e0e-full.webp",
+      "https://photos.zillowstatic.com/fp/dab1158aa0e60137fd3a93468c3de60b-full.webp",
+      "https://photos.zillowstatic.com/fp/2c8dac95250ef7109bde4e115bcc574b-full.webp",
+      "https://photos.zillowstatic.com/fp/af1af77f95505e4c0e9d24141842ff6a-full.webp",
+      "https://photos.zillowstatic.com/fp/d07611b7718d0804e8f95883629563a3-full.webp",
+      "https://photos.zillowstatic.com/fp/174d2b80523d7e7953de4627e73627f0-full.webp",
+      "https://photos.zillowstatic.com/fp/1d6f7c0e9fbeec494be16a0968d52201-full.webp",
+      "https://photos.zillowstatic.com/fp/c2117b2a0be95d1d902ce48b3010d28d-full.webp",
+      "https://photos.zillowstatic.com/fp/5900af3b93ae9af47c0dd39e1e9a6a39-full.webp",
+      "https://photos.zillowstatic.com/fp/90a537442b19896e38ef504e7a2ac283-full.webp",
+      "https://photos.zillowstatic.com/fp/c9fbc6620a01dbbcdd425fae36889feb-full.webp",
+      "https://photos.zillowstatic.com/fp/9f6bf573af7058821e9d24440a16678d-full.webp",
+      "https://photos.zillowstatic.com/fp/82e3607ff9b6e9451317b90ba818a9b6-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 52,
+        "label": "Walk 21m → Bedford Av · L (+1 transfer) → My office · ~52m"
+      },
+      "gf": {
+        "minutes": 45,
+        "label": "Walk 21m → Bedford Av · L (+1 transfer) → GF's office · ~45m"
+      }
+    }
+  },
+  {
+    "id": "66-ainslie-street",
+    "name": "66 Ainslie Street",
+    "address": "66 Ainslie Street, Brooklyn, NY 11211",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7124,
+    "lng": -73.9522,
+    "priceMin": 4795,
+    "priceMax": 4795,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/66-ainslie-street-brooklyn/5g",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/352fa26b7ccb0854343d88e8c4bf07e3-full.webp",
+      "https://photos.zillowstatic.com/fp/e119663be5f54cd2f7e868da51594e15-full.webp",
+      "https://photos.zillowstatic.com/fp/7301baf2fce80c7831699420974defe8-full.webp",
+      "https://photos.zillowstatic.com/fp/2e8c781ebe3f5b990a847a2f8ea71d22-full.webp",
+      "https://photos.zillowstatic.com/fp/907481e99aaff45ff5ba7b9859c9a6aa-full.webp",
+      "https://photos.zillowstatic.com/fp/eca2c9d65ad266860f178376b89b111c-full.webp",
+      "https://photos.zillowstatic.com/fp/0019c8f63fce6d8d2146d7ac6f8ff5ef-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 22,
+        "label": "Walk 1m → Metropolitan Av · G → My office · ~22m"
+      },
+      "gf": {
+        "minutes": 30,
+        "label": "Walk 4m → Lorimer St · L (+1 transfer) → GF's office · ~30m"
+      }
+    }
+  },
+  {
+    "id": "lorimer-house",
+    "name": "Lorimer House",
+    "address": "265 Lorimer Street, Brooklyn, NY 11206",
+    "neighborhood": "Williamsburg",
+    "lat": 40.70514,
+    "lng": -73.94857,
+    "priceMin": 4175,
+    "priceMax": 4175,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/lorimer-house/255",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/b2468df9409ef63dd078742be2275ac1-full.webp",
+      "https://photos.zillowstatic.com/fp/f843521ca0a639fc322c517bae5993b4-full.webp",
+      "https://photos.zillowstatic.com/fp/8f5409235ae4d15a89a4d830e78957e4-full.webp",
+      "https://photos.zillowstatic.com/fp/5543a4631a84165b581ca4f1881172bc-full.webp",
+      "https://photos.zillowstatic.com/fp/9dc5bd87d587680c00ef2e2426287ef5-full.webp",
+      "https://photos.zillowstatic.com/fp/4e257392c5aa118bac12e8a8ec7b97c4-full.webp",
+      "https://photos.zillowstatic.com/fp/d82e068779cd7bb599e560e4288e6f1c-full.webp",
+      "https://photos.zillowstatic.com/fp/18daa7ff937fddfd3c8030dc4dee9428-full.webp",
+      "https://photos.zillowstatic.com/fp/304a576570ef4797922c9598df89ef10-full.webp",
+      "https://photos.zillowstatic.com/fp/d1d9e8d0fe003ccbbc23b79cc20fd22c-full.webp",
+      "https://photos.zillowstatic.com/fp/07426b462e1715cbdce9b0919f9f445c-full.webp",
+      "https://photos.zillowstatic.com/fp/ab83a1b56e7c00170172da993d66d559-full.webp",
+      "https://photos.zillowstatic.com/fp/dd18cde073c2236bebe6ed64333b22c9-full.webp",
+      "https://photos.zillowstatic.com/fp/717685162260c7ea1c4838d27d6a77ba-full.webp",
+      "https://photos.zillowstatic.com/fp/9b6c54f25eaaa96f6d175765240ddaf3-full.webp",
+      "https://photos.zillowstatic.com/fp/923304b960b01e89c42db2b11f77d79f-full.webp",
+      "https://photos.zillowstatic.com/fp/63aac8df8e40e978c4667a2b3d1736b8-full.webp",
+      "https://photos.zillowstatic.com/fp/989732c2a138aa6dcfd059c0f1413edc-full.webp",
+      "https://photos.zillowstatic.com/fp/5018ebca7daa197fa2fed84ca17ce67e-full.webp",
+      "https://photos.zillowstatic.com/fp/6cd3a51f75d9fa48634fde3b3fa1500f-full.webp",
+      "https://photos.zillowstatic.com/fp/0513baffb27e5f01a8e3c03f893c214d-full.webp",
+      "https://photos.zillowstatic.com/fp/fb28d5b4525d7f421b3b4f870160d999-full.webp",
+      "https://photos.zillowstatic.com/fp/84cd83a56462e67d8c1154159dde10a7-full.webp",
+      "https://photos.zillowstatic.com/fp/f1e730ad0849b525dbfdca86ea7b7828-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 23,
+        "label": "Walk 3m → Broadway · G → My office · ~23m"
+      },
+      "gf": {
+        "minutes": 38,
+        "label": "Walk 3m → Broadway · G (+1 transfer) → GF's office · ~38m"
+      }
+    }
+  },
+  {
+    "id": "312-broadway",
+    "name": "312 Broadway",
+    "address": "312 Broadway, Brooklyn, NY 11211",
+    "neighborhood": "Williamsburg",
+    "lat": 40.708115,
+    "lng": -73.95926,
+    "priceMin": 4550,
+    "priceMax": 4550,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/312-broadway-brooklyn/4a",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Gallery includes 1 floor plan(s). Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Outdoor / roof",
+      "Elevator"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/ec94f383de69d003081a00da79028900-full.webp",
+      "https://photos.zillowstatic.com/fp/bb026f7ba1aec2af88ca2c88eafed786-full.webp",
+      "https://photos.zillowstatic.com/fp/2cf87b0ca893df94c5d206317cb57f8a-full.webp",
+      "https://photos.zillowstatic.com/fp/a03ba5aca49a31a3ea0a066e69e082d9-full.webp",
+      "https://photos.zillowstatic.com/fp/aab6c6160a8c5e77f28d0b2dfb58f1c8-full.webp",
+      "https://photos.zillowstatic.com/fp/a7e724357444f907de59353a9e6ec2ba-full.webp",
+      "https://photos.zillowstatic.com/fp/ebc38fd6c95f0139127d4e9854d8dfcc-full.webp",
+      "https://photos.zillowstatic.com/fp/4740d41bd047261e7fb2f4e22d24f39b-full.webp",
+      "https://photos.zillowstatic.com/fp/5cf351eb6c14c54a75b690966771d7b6-full.webp",
+      "https://photos.zillowstatic.com/fp/706475d7b061c59220ce4e79fb46e918-full.webp",
+      "https://photos.zillowstatic.com/fp/53724343f6b53b5b0325fb825827c75f-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 33,
+        "label": "Walk 13m → Broadway · G → My office · ~33m"
+      },
+      "gf": {
+        "minutes": 37,
+        "label": "Walk 2m → Marcy Av · M (+1 transfer) → GF's office · ~37m"
+      }
+    }
+  },
+  {
+    "id": "the-bellslip",
+    "name": "The Bellslip",
+    "address": "1 Bell Slip, Brooklyn, NY 11222",
+    "neighborhood": "Greenpoint",
+    "lat": 40.73714,
+    "lng": -73.95848,
+    "priceMin": 4121,
+    "priceMax": 4300,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-bellslip/002e",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$4,121 (base $4,300). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "In-unit washer/dryer",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof",
+      "Elevator",
+      "Package room"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/5524bf78ae498d6dd04e2a49961cd902-full.webp",
+      "https://photos.zillowstatic.com/fp/79a49b68237258bb91a46f01702d4ba0-full.webp",
+      "https://photos.zillowstatic.com/fp/5bff701f83fa597388d3b65539755217-full.webp",
+      "https://photos.zillowstatic.com/fp/eebdd2b2fbeacd71a0c1c1abb6d89c7f-full.webp",
+      "https://photos.zillowstatic.com/fp/4b9f6b8ff436dd044c82193d16bc97c7-full.webp",
+      "https://photos.zillowstatic.com/fp/c3f56c1722d69de799a8bc0122bedf66-full.webp",
+      "https://photos.zillowstatic.com/fp/6f6a3cf80de0d0f3cbef2f6be7838c45-full.webp",
+      "https://photos.zillowstatic.com/fp/2270c3fb97ec09626380a3c706623ba2-full.webp",
+      "https://photos.zillowstatic.com/fp/67ae84694ec3018590bf741b89294aa0-full.webp",
+      "https://photos.zillowstatic.com/fp/3f5abd34c293556fc95281c284221d2d-full.webp",
+      "https://photos.zillowstatic.com/fp/c1dece5f0278b2775d78125ff3eaf2dd-full.webp",
+      "https://photos.zillowstatic.com/fp/c902c409bfcf77158f25b57cd81edf2c-full.webp",
+      "https://photos.zillowstatic.com/fp/75f51a69f06a2a1f71487aa1fbda6349-full.webp",
+      "https://photos.zillowstatic.com/fp/6f3493e03284db4673ef3a9a1c1ef6a3-full.webp",
+      "https://photos.zillowstatic.com/fp/71600803b6ddac80b6e98849e2273764-full.webp",
+      "https://photos.zillowstatic.com/fp/83488ce45e705aefe5cb30feaeff6de5-full.webp",
+      "https://photos.zillowstatic.com/fp/6f65877bb4954d04b836f598ea48b902-full.webp",
+      "https://photos.zillowstatic.com/fp/4f790478bba100a673febc71d1341314-full.webp",
+      "https://photos.zillowstatic.com/fp/8a5ff54e3ca27e96d0787e0e8d51e083-full.webp",
+      "https://photos.zillowstatic.com/fp/ca36e63ea11aa217b5937bf96befc583-full.webp",
+      "https://photos.zillowstatic.com/fp/dc0bd6ba0a103e09457c0c753237e5f7-full.webp",
+      "https://photos.zillowstatic.com/fp/e80eeb229843f793a88068055eb7fd58-full.webp",
+      "https://photos.zillowstatic.com/fp/003cfdced551ada472df71ca20ace3af-full.webp",
+      "https://photos.zillowstatic.com/fp/ba30bcd4f10824b748ca2dbc5dc41b89-full.webp",
+      "https://photos.zillowstatic.com/fp/d534e91466160cef3e8cd0fc89b18f3d-full.webp",
+      "https://photos.zillowstatic.com/fp/a8aa20cf8a1708c5d65b2bae536b15d7-full.webp",
+      "https://photos.zillowstatic.com/fp/95e6679cfafe8ddcbcb5d779508126aa-full.webp",
+      "https://photos.zillowstatic.com/fp/cb5a8a221b3abe1abd20ca1cea1c8ef5-full.webp",
+      "https://photos.zillowstatic.com/fp/d78ce95ff944234cbdc1c2fbcc67b85e-full.webp",
+      "https://photos.zillowstatic.com/fp/d92cf40141854521fc3beb28cbe7783a-full.webp",
+      "https://photos.zillowstatic.com/fp/8ed5d91e3696b93a4cd9668f457f52a8-full.webp",
+      "https://photos.zillowstatic.com/fp/6ba4be4e61e1a11048c59aa0ea022a77-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 38,
+        "label": "Walk 12m → Greenpoint Av · G → My office · ~38m"
+      },
+      "gf": {
+        "minutes": 24,
+        "label": "Walk 12m → Vernon Blvd-Jackson Av · 7 → GF's office · ~24m"
+      }
+    }
+  },
+  {
+    "id": "the-riverie",
+    "name": "The Riverie",
+    "address": "18 India Street, Brooklyn, NY 11222",
+    "neighborhood": "Greenpoint",
+    "lat": 40.731316,
+    "lng": -73.9616,
+    "priceMin": 4395,
+    "priceMax": 4795,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-riverie/505p",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Net effective ~$4,395 (base $4,795). Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/7c89f2d82f23cc0594875a763c816e14-full.webp",
+      "https://photos.zillowstatic.com/fp/0d279a5bde38cebf32dd0f32522f778c-full.webp",
+      "https://photos.zillowstatic.com/fp/3f1169678b62ddc1e764d625a676f782-full.webp",
+      "https://photos.zillowstatic.com/fp/fe62069f214b500f90a46ac6d1440b4d-full.webp",
+      "https://photos.zillowstatic.com/fp/e05d42707c304710fcfc69b4e39bc4fe-full.webp",
+      "https://photos.zillowstatic.com/fp/6c1973cbfb28a733983dcb5304c6dc59-full.webp",
+      "https://photos.zillowstatic.com/fp/47cd47235db9a0b086c4a66b0c8a81ec-full.webp",
+      "https://photos.zillowstatic.com/fp/300f438cb9f553c4027062ecd998f1b4-full.webp",
+      "https://photos.zillowstatic.com/fp/b26e01b7826ff50f61f18f9d19ecbdd2-full.webp",
+      "https://photos.zillowstatic.com/fp/3b0e0401d043d3104251edb4339870b0-full.webp",
+      "https://photos.zillowstatic.com/fp/4038b4e4ef43ab9dd5216c4de4a3b2a4-full.webp",
+      "https://photos.zillowstatic.com/fp/d419e4022381f1896985e0811320f88a-full.webp",
+      "https://photos.zillowstatic.com/fp/66f44776fdf99cae1f4695d8311e58f3-full.webp",
+      "https://photos.zillowstatic.com/fp/e0bc83d4459d1b328dfbe3b2a3870168-full.webp",
+      "https://photos.zillowstatic.com/fp/2d6c8a32d4b1297e6abaac2308ce39af-full.webp",
+      "https://photos.zillowstatic.com/fp/db07c4280442021ce650fb54d57c8341-full.webp",
+      "https://photos.zillowstatic.com/fp/37d4da42b2e5b6b13be40c84761a6dd8-full.webp",
+      "https://photos.zillowstatic.com/fp/17fe69fe39fb43ae6d37fb63135e81df-full.webp",
+      "https://photos.zillowstatic.com/fp/483d14279771331ff2a40ded190da6ab-full.webp",
+      "https://photos.zillowstatic.com/fp/6105e54222481780ed7c22c3558d7d8e-full.webp",
+      "https://photos.zillowstatic.com/fp/42ce2fc45c923f6bd9a5144f09923efc-full.webp",
+      "https://photos.zillowstatic.com/fp/6a89f02ffb4884bcfd612d7ca2e96542-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 36,
+        "label": "Walk 10m → Greenpoint Av · G → My office · ~36m"
+      },
+      "gf": {
+        "minutes": 39,
+        "label": "Walk 10m → Greenpoint Av · G (+1 transfer) → GF's office · ~39m"
+      }
+    }
+  },
+  {
+    "id": "the-dupont",
+    "name": "The Dupont",
+    "address": "16 Dupont Street, Brooklyn, NY 11222",
+    "neighborhood": "Greenpoint",
+    "lat": 40.735397,
+    "lng": -73.9601,
+    "priceMin": 4850,
+    "priceMax": 4850,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-dupont/11f",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof",
+      "Elevator"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/76cf7b077423ff4fb35fe62eb59b5fb6-full.webp",
+      "https://photos.zillowstatic.com/fp/b9ffdae28a32b616c83b2ee9bd783306-full.webp",
+      "https://photos.zillowstatic.com/fp/2cdcc639515dbd57b7c3c65ea3d4b40d-full.webp",
+      "https://photos.zillowstatic.com/fp/e8645b782ff3a2cde39ffb039ae251d7-full.webp",
+      "https://photos.zillowstatic.com/fp/25cfda3dca21b9c972e7ce8e0b3b13bd-full.webp",
+      "https://photos.zillowstatic.com/fp/e3c525500774a39e666e44d661b9f274-full.webp",
+      "https://photos.zillowstatic.com/fp/659f7db88bcffddbae26b5ad23161f14-full.webp",
+      "https://photos.zillowstatic.com/fp/06745f4279b0fc29978adf57a48ffba4-full.webp",
+      "https://photos.zillowstatic.com/fp/90aeb412919f866245ed7a1084e02dbf-full.webp",
+      "https://photos.zillowstatic.com/fp/93c5e2e2f29c9bc3e1c9dcf41f89248f-full.webp",
+      "https://photos.zillowstatic.com/fp/42511922db1f1ef2685059df5ecdf88d-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 36,
+        "label": "Walk 10m → Greenpoint Av · G → My office · ~36m"
+      },
+      "gf": {
+        "minutes": 28,
+        "label": "Walk 16m → Vernon Blvd-Jackson Av · 7 → GF's office · ~28m"
+      }
+    }
+  },
+  {
+    "id": "the-monterey-175-east-96-street",
+    "name": "The Monterey",
+    "address": "175 East 96th Street, New York, NY 10128",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7857,
+    "lng": -73.9496,
+    "priceMin": 4850,
+    "priceMax": 4850,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-monterey-175-east-96-street-new_york/16h",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: 1/1/2027. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/769bc4f18acf593ef1ceffc9c93a6779-full.webp",
+      "https://photos.zillowstatic.com/fp/3ec71bf0d182cc5d51e74e0d9f43c223-full.webp",
+      "https://photos.zillowstatic.com/fp/5923b4e3c52957f7c2154442d35dc58d-full.webp",
+      "https://photos.zillowstatic.com/fp/7531af6c3449abe684a54bcab380e2be-full.webp",
+      "https://photos.zillowstatic.com/fp/5ea5d9b575d4b431b42cb5bf821ff0c0-full.webp",
+      "https://photos.zillowstatic.com/fp/fcf2ed6e1cc875610cca154076533f24-full.webp",
+      "https://photos.zillowstatic.com/fp/5f7a2bccad9dcdd526ec54fd1c3de9c7-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 44,
+        "label": "Walk 4m → 96 St · Q → My office · ~44m"
+      },
+      "gf": {
+        "minutes": 20,
+        "label": "Walk 2m → 96 St · 6 → GF's office · ~20m"
+      }
+    }
+  },
+  {
+    "id": "normandie-court",
+    "name": "Normandie Court",
+    "address": "225 East 95th Street, New York, NY 10128",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7842,
+    "lng": -73.9482,
+    "priceMin": 4700,
+    "priceMax": 4700,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/normandie-court/c27m",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Gallery includes 2 floor plan(s). Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/f5ebc237b8c5e886d2d8cd4c689213c1-full.webp",
+      "https://photos.zillowstatic.com/fp/1f6daccff1d3977a2d8c240722bb6b22-full.webp",
+      "https://photos.zillowstatic.com/fp/e89b22b04f7b20679b25ba02666e3b36-full.webp",
+      "https://photos.zillowstatic.com/fp/bb286bc08d32748f6cd206f4701a1deb-full.webp",
+      "https://photos.zillowstatic.com/fp/23f55091b43e19037304e71c0c958437-full.webp",
+      "https://photos.zillowstatic.com/fp/1dc87875b0d62c0c5cca49ea6ac2acf7-full.webp",
+      "https://photos.zillowstatic.com/fp/733e5eebbc8209ed08e876866fdec633-full.webp",
+      "https://photos.zillowstatic.com/fp/879e981695926cc69633b294b2118027-full.webp",
+      "https://photos.zillowstatic.com/fp/204c7d349526b6e3e847f29b2712cc84-full.webp",
+      "https://photos.zillowstatic.com/fp/cbec13f7a19cfae417810beec4e5dab3-full.webp",
+      "https://photos.zillowstatic.com/fp/9aab3d6611534c0a564ab94f530d015d-full.webp",
+      "https://photos.zillowstatic.com/fp/4bc5944a1302bfbf6d4449b43be02c59-full.webp",
+      "https://photos.zillowstatic.com/fp/3924353c191bf46d012794ac7c6a42d2-full.webp",
+      "https://photos.zillowstatic.com/fp/ef9f76a61ae47d12c7cac07e995440b6-full.webp",
+      "https://photos.zillowstatic.com/fp/5150506038a3d5eb45f08b560e6fe401-full.webp",
+      "https://photos.zillowstatic.com/fp/da5bc22d40b20a8dfb157acbf184a890-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 41,
+        "label": "Walk 1m → 96 St · Q → My office · ~41m"
+      },
+      "gf": {
+        "minutes": 23,
+        "label": "Walk 5m → 96 St · 6 → GF's office · ~23m"
+      }
+    }
+  },
+  {
+    "id": "the-brittany",
+    "name": "The Brittany",
+    "address": "1775 York Avenue, New York, NY 10128",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7802,
+    "lng": -73.9445,
+    "priceMin": 4895,
+    "priceMax": 4895,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/the-brittany/16c",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/cb77e0c72438a1b8679c7bc9aeb5bb6c-full.webp",
+      "https://photos.zillowstatic.com/fp/63fc517197b8c164a01fd2337cd35777-full.webp",
+      "https://photos.zillowstatic.com/fp/c76cee7f6f96e46d2b4a5bb0b5918376-full.webp",
+      "https://photos.zillowstatic.com/fp/b578c60bb532fe291990689869b8ea8d-full.webp",
+      "https://photos.zillowstatic.com/fp/77a1d0c25eaf3abcba33d1f244dca849-full.webp",
+      "https://photos.zillowstatic.com/fp/e6665c99eb81e2cbce7105556071c3ac-full.webp",
+      "https://photos.zillowstatic.com/fp/09ad10713208448491c6a3ecce66eba7-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 48,
+        "label": "Walk 8m → 96 St · Q → My office · ~48m"
+      },
+      "gf": {
+        "minutes": 30,
+        "label": "Walk 15m → 86 St · 4 → GF's office · ~30m"
+      }
+    }
+  },
+  {
+    "id": "225-east-63rd-street",
+    "name": "225 East 63rd Street",
+    "address": "225 East 63rd Street, New York, NY 10065",
+    "neighborhood": "Upper East Side",
+    "lat": 40.7638,
+    "lng": -73.9635,
+    "priceMin": 5000,
+    "priceMax": 5000,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/225-east-63rd-street-new_york/2h",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/4d509c79f943211345e9284e963efc0f-full.webp",
+      "https://photos.zillowstatic.com/fp/94aba6c5bf0564d6826b3956bc36a405-full.webp",
+      "https://photos.zillowstatic.com/fp/36624e13c25924ee9fbcc2ca76a3089a-full.webp",
+      "https://photos.zillowstatic.com/fp/5b008ff4eac8dbc8b343392e4ee98636-full.webp",
+      "https://photos.zillowstatic.com/fp/a3e27db4dd3535ed72e7349cdd58f8d9-full.webp",
+      "https://photos.zillowstatic.com/fp/173ac3a25db549bf3b7163c4b758e37c-full.webp",
+      "https://photos.zillowstatic.com/fp/402655fcb772265b5c09cf4806d0e542-full.webp",
+      "https://photos.zillowstatic.com/fp/0cc51570268dadb0220c2df2aa232f8f-full.webp",
+      "https://photos.zillowstatic.com/fp/d8ce5bdf8f9cddc52ec9dc5c089868b3-full.webp",
+      "https://photos.zillowstatic.com/fp/daa6adc526091d2b59900c22a29485bc-full.webp",
+      "https://photos.zillowstatic.com/fp/f0c1b0228b3afe8cb30506b08f26e26c-full.webp",
+      "https://photos.zillowstatic.com/fp/a36c324a2a744755c785819fbbdce85c-full.webp",
+      "https://photos.zillowstatic.com/fp/42ce3305b5b649ffd1c0d4460ff2a6af-full.webp",
+      "https://photos.zillowstatic.com/fp/e14a62a47aef8eb37391f5be6e6050f4-full.webp",
+      "https://photos.zillowstatic.com/fp/50cd4481e1cdb8cf049894623c4c1f74-full.webp",
+      "https://photos.zillowstatic.com/fp/460a242d83bad5451c71e45caf68d961-full.webp",
+      "https://photos.zillowstatic.com/fp/468f8c8863521daef76e2895bbc845ac-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 38,
+        "label": "Walk 4m → Lexington Av/63 St · Q → My office · ~38m"
+      },
+      "gf": {
+        "minutes": 16,
+        "label": "Walk 6m → 59 St · 4 → GF's office · ~16m"
+      }
+    }
+  },
+  {
+    "id": "100-maiden-lane",
+    "name": "100 Maiden Lane",
+    "address": "100 Maiden Lane, New York, NY 10038",
+    "neighborhood": "FiDi",
+    "lat": 40.7067,
+    "lng": -74.0073,
+    "priceMin": 4850,
+    "priceMax": 4850,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/100-maiden-lane-new_york/ml2203",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Gallery includes 1 floor plan(s). Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/8cc9d353a6838feae749b8bdcb5c7635-full.webp",
+      "https://photos.zillowstatic.com/fp/8486c6cc14b8bda36c3d2bbb893134ab-full.webp",
+      "https://photos.zillowstatic.com/fp/a1c590a0795a5b2aa1bb39feb69d42eb-full.webp",
+      "https://photos.zillowstatic.com/fp/1526d0c60627bffb65f805209db05ce7-full.webp",
+      "https://photos.zillowstatic.com/fp/6047fcef4d38f2494ffaab7f4fd62208-full.webp",
+      "https://photos.zillowstatic.com/fp/a02d320e4c52f54d2f3bec12cac6b76d-full.webp",
+      "https://photos.zillowstatic.com/fp/ce56c936db3eb081f6ae46c96316c56a-full.webp",
+      "https://photos.zillowstatic.com/fp/4c78aa4f042b1e2662a9ded73ba571e7-full.webp",
+      "https://photos.zillowstatic.com/fp/5ec2523554eea25f4e122cf840da9a97-full.webp",
+      "https://photos.zillowstatic.com/fp/17825b12a409982ae50f372b8b6ec652-full.webp",
+      "https://photos.zillowstatic.com/fp/47048bb460c13ea4f6d76cc2dedee671-full.webp",
+      "https://photos.zillowstatic.com/fp/c2c3698d712f2123dbb7915556859dd4-full.webp",
+      "https://photos.zillowstatic.com/fp/8b8b0c51d1c248c45fb5e92164d6dac2-full.webp",
+      "https://photos.zillowstatic.com/fp/87e0581f5426202ce9021c870be47b47-full.webp",
+      "https://photos.zillowstatic.com/fp/d231af294fab603388c47fb03152b6d6-full.webp",
+      "https://photos.zillowstatic.com/fp/c4dc65e907a8f20421ca396e8d4dd053-full.webp",
+      "https://photos.zillowstatic.com/fp/dec259695ad21c78b0e392ce1436839d-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 16,
+        "label": "Walk 2m → Wall St · 2 → My office · ~16m"
+      },
+      "gf": {
+        "minutes": 24,
+        "label": "Walk 7m → Fulton St · 5 → GF's office · ~24m"
+      }
+    }
+  },
+  {
+    "id": "2-gold-street",
+    "name": "2 Gold Street",
+    "address": "2 Gold Street, New York, NY 10038",
+    "neighborhood": "FiDi",
+    "lat": 40.70741,
+    "lng": -74.006935,
+    "priceMin": 5095,
+    "priceMax": 5095,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/2-gold-street-new_york/4202",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/703260824941910f61778de18fb45325-full.webp",
+      "https://photos.zillowstatic.com/fp/aa70774ce913214bb9fbb7c68dc56397-full.webp",
+      "https://photos.zillowstatic.com/fp/bbcac52dda839593ba3fdc111d28aa23-full.webp",
+      "https://photos.zillowstatic.com/fp/837365bdd5745a658be328ba044c4fbe-full.webp",
+      "https://photos.zillowstatic.com/fp/7f32729efcc0b011932e7f3b90833c67-full.webp",
+      "https://photos.zillowstatic.com/fp/8b709c31800e1505455b5aeebbe38295-full.webp",
+      "https://photos.zillowstatic.com/fp/5e0fc13fdb74481eef96af5b02af2ad8-full.webp",
+      "https://photos.zillowstatic.com/fp/a879af217a7e98a788690e7ed011c8fa-full.webp",
+      "https://photos.zillowstatic.com/fp/607485d457ff12b2cbe2ff395467da43-full.webp",
+      "https://photos.zillowstatic.com/fp/9d3d6423854c1b924bd2a88d560a4778-full.webp",
+      "https://photos.zillowstatic.com/fp/75b8c0a36428d905a37ef5f80a81716f-full.webp",
+      "https://photos.zillowstatic.com/fp/f21de9a88d28960d722822bcf343cbab-full.webp",
+      "https://photos.zillowstatic.com/fp/500725490a1413da990ef28b8a22d04f-full.webp",
+      "https://photos.zillowstatic.com/fp/5546ddf03c7dd7b2e287e73c7ac84b83-full.webp",
+      "https://photos.zillowstatic.com/fp/670380beaf1baffa3dd4b1dd138e5bbf-full.webp",
+      "https://photos.zillowstatic.com/fp/4837200fa7faffd422b1266997e28b61-full.webp",
+      "https://photos.zillowstatic.com/fp/e0c33d10d72e820089bcb4fc894aad2d-full.webp",
+      "https://photos.zillowstatic.com/fp/99a46d005863509a7e69f9eae243a842-full.webp",
+      "https://photos.zillowstatic.com/fp/0136b4dfd1128bb7c4928f52d476a2f2-full.webp",
+      "https://photos.zillowstatic.com/fp/8d12efc753c772cdafe10e8c2912a09f-full.webp",
+      "https://photos.zillowstatic.com/fp/7dc1eba4718e9f07ba3d31bfebfbe595-full.webp",
+      "https://photos.zillowstatic.com/fp/1636ea84ccc7be54a80900d37d9a588d-full.webp",
+      "https://photos.zillowstatic.com/fp/fc797c728d6c6e77897ed1c921c84f95-full.webp",
+      "https://photos.zillowstatic.com/fp/8decb4d22c7ce151384b700b6a410154-full.webp",
+      "https://photos.zillowstatic.com/fp/f5f8da7821fbab872ffe60c577d86e16-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 17,
+        "label": "Walk 3m → Wall St · 2 → My office · ~17m"
+      },
+      "gf": {
+        "minutes": 23,
+        "label": "Walk 6m → Fulton St · 5 → GF's office · ~23m"
+      }
+    }
+  },
+  {
+    "id": "15-cliff",
+    "name": "15 Cliff",
+    "address": "15 Cliff Street, New York, NY 10038",
+    "neighborhood": "FiDi",
+    "lat": 40.7083,
+    "lng": -74.0055,
+    "priceMin": 4965,
+    "priceMax": 4965,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/15-cliff/006d",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "Available: Available now. Unit listing photos + floor plans from the StreetEasy unit page.",
+    "highlights": [
+      "Floor plan included",
+      "Doorman / concierge",
+      "Gym",
+      "Outdoor / roof",
+      "Elevator",
+      "Pets allowed"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/512fa3e70ce9a128f7a5d0b280ed39c7-full.webp",
+      "https://photos.zillowstatic.com/fp/6541b548b216f814ff07ab3af7141914-full.webp",
+      "https://photos.zillowstatic.com/fp/2325e95276fec052d4603ed432207e86-full.webp",
+      "https://photos.zillowstatic.com/fp/2a575011544699ef4a79dac95d53e20c-full.webp",
+      "https://photos.zillowstatic.com/fp/4b0835d861bad2a18a32c8aab4a73d35-full.webp",
+      "https://photos.zillowstatic.com/fp/d63b630fa5e71b3920b15cc0c0ced900-full.webp",
+      "https://photos.zillowstatic.com/fp/cbb4f039a016db38054ef7b80dac6159-full.webp",
+      "https://photos.zillowstatic.com/fp/1b80af216cfeac0567bfb23f0f5b6f66-full.webp",
+      "https://photos.zillowstatic.com/fp/5618aa8c94b5bcbab7df799df4527db7-full.webp",
+      "https://photos.zillowstatic.com/fp/af5a2c91e9656125eac93c904d5a141f-full.webp",
+      "https://photos.zillowstatic.com/fp/c64b4bdc81c816c41473efe2c27c1fdd-full.webp",
+      "https://photos.zillowstatic.com/fp/0a86ec8e2bd8342b73944ecf1d8dbd69-full.webp",
+      "https://photos.zillowstatic.com/fp/dfd77a52b85d2f58a4654023710254a7-full.webp",
+      "https://photos.zillowstatic.com/fp/d097bf4e7a2f1569ce4ef89ea3fdb6b4-full.webp",
+      "https://photos.zillowstatic.com/fp/4f1a8deea9f231850bdb72d15927c070-full.webp",
+      "https://photos.zillowstatic.com/fp/b546cb4bc7147195a894b80bbc42313a-full.webp",
+      "https://photos.zillowstatic.com/fp/187c603ba94568d984552ce7c886358e-full.webp",
+      "https://photos.zillowstatic.com/fp/3df5ea8b7b44c03248431204a10642c3-full.webp",
+      "https://photos.zillowstatic.com/fp/70d3c61c1aac58283d2b11c93c306c09-full.webp",
+      "https://photos.zillowstatic.com/fp/1d92ae3ea1bbb74565a2b5072c942446-full.webp",
+      "https://photos.zillowstatic.com/fp/fcf1950ed9cead6fc4b7108b2a1e8baf-full.webp",
+      "https://photos.zillowstatic.com/fp/91af3f3084616bfce55f854c851863f1-full.webp",
+      "https://photos.zillowstatic.com/fp/a7a9da0b5c9a391fc9b95f35eff1895e-full.webp",
+      "https://photos.zillowstatic.com/fp/2924373d629b894df6a6c187a8c5d6f0-full.webp",
+      "https://photos.zillowstatic.com/fp/0947b025c21259f3981d6a794a8ff4a4-full.webp",
+      "https://photos.zillowstatic.com/fp/476f302cfb230104fe994d123649f894-full.webp",
+      "https://photos.zillowstatic.com/fp/1b3688e7d0f554da4a503d8d3f45fe08-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 18,
+        "label": "Walk 2m → Fulton St · 2 → My office · ~18m"
+      },
+      "gf": {
+        "minutes": 24,
+        "label": "Walk 7m → Fulton St · 5 → GF's office · ~24m"
+      }
+    }
+  },
+  {
+    "id": "118-bedford",
+    "name": "118 Bedford Avenue",
+    "address": "118 Bedford Avenue, Brooklyn, NY 11249",
+    "neighborhood": "Williamsburg",
+    "lat": 40.719883,
+    "lng": -73.95589,
+    "priceMin": 4000,
+    "priceMax": 4000,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/118-bedford-avenue-brooklyn/3rr",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "~0.22 mi from McCarren Park. Available: Available now. Unit listing photos from StreetEasy.",
+    "highlights": [
+      "Near McCarren Park",
+      "700 ft²"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/5835ceb4eb2699b4d07860842f982f46-full.webp",
+      "https://photos.zillowstatic.com/fp/3b1825eb56d5b28fb610c79785dd944b-full.webp",
+      "https://photos.zillowstatic.com/fp/71b7977410e5c200821dfc10a21adaf2-full.webp",
+      "https://photos.zillowstatic.com/fp/11e787b86211f16f9e0cc09b0a25ef82-full.webp",
+      "https://photos.zillowstatic.com/fp/20a3ab5acd9a5d1ab0eda5b1f86a497f-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 35,
+        "label": "Walk 14m → Metropolitan Av · G → My office · ~35m"
+      },
+      "gf": {
+        "minutes": 29,
+        "label": "Walk 5m → Bedford Av · L (+1 transfer) → GF's office · ~29m"
+      }
+    }
+  },
+  {
+    "id": "163-richardson",
+    "name": "163 Richardson Street",
+    "address": "163 Richardson Street, Brooklyn, NY 11222",
+    "neighborhood": "Williamsburg",
+    "lat": 40.718967,
+    "lng": -73.94462,
+    "priceMin": 4499,
+    "priceMax": 4499,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/10-herbert-street-brooklyn/1",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "~0.44 mi from McCarren Park. Available: Available now. Unit listing photos from StreetEasy.",
+    "highlights": [
+      "Near McCarren Park"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/3c98ba972647a6ae0305f4540e009ca2-full.webp",
+      "https://photos.zillowstatic.com/fp/ba0fc1acc569af3315729f6223361989-full.webp",
+      "https://photos.zillowstatic.com/fp/8cb965be830f6e4e051fe2474315e00f-full.webp",
+      "https://photos.zillowstatic.com/fp/dac767a3e3249e54762ca895a7b80c1f-full.webp",
+      "https://photos.zillowstatic.com/fp/9bed0e1d02e4e757263fa8f5fec354b9-full.webp",
+      "https://photos.zillowstatic.com/fp/3d5891115353c134822fbac77fb1ede6-full.webp",
+      "https://photos.zillowstatic.com/fp/4fbba7085c4a78e90321a12672d7f049-full.webp",
+      "https://photos.zillowstatic.com/fp/f79b9b846b56c3aa27c8e9c8a99860f1-full.webp",
+      "https://photos.zillowstatic.com/fp/f7ada1eb30e3c4cf5993a264bd805cbb-full.webp",
+      "https://photos.zillowstatic.com/fp/fadbc3f82243fda372299787c2f2659c-full.webp",
+      "https://photos.zillowstatic.com/fp/2fc228b8cec5aaebcff5a2b0541395e9-full.webp",
+      "https://photos.zillowstatic.com/fp/750158c88bd83723606442595da93219-full.webp",
+      "https://photos.zillowstatic.com/fp/728ef3cf4f10d5492b6c84545d9b311e-full.webp",
+      "https://photos.zillowstatic.com/fp/feabc7ae388ff9acd7463c80e9d69bdf-full.webp",
+      "https://photos.zillowstatic.com/fp/7d31f5d2f6971d7697f3c376dd9e073f-full.webp",
+      "https://photos.zillowstatic.com/fp/d9e72be497a26f27e0d8fa3229fb5b5d-full.webp",
+      "https://photos.zillowstatic.com/fp/7a38088d68630826e0232f0fab73de60-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 35,
+        "label": "Walk 14m → Metropolitan Av · G → My office · ~35m"
+      },
+      "gf": {
+        "minutes": 35,
+        "label": "Walk 8m → Graham Av · L (+1 transfer) → GF's office · ~35m"
+      }
+    }
+  },
+  {
+    "id": "atelier-williamsburg",
+    "name": "Atelier Williamsburg",
+    "address": "239 North 9th Street, Brooklyn, NY 11211",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7173,
+    "lng": -73.9536,
+    "priceMin": 5378,
+    "priceMax": 5378,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/atelier-williamsburg/e503",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "~0.30 mi from McCarren Park. Available: 12/4/2026. Unit listing photos from StreetEasy.",
+    "highlights": [
+      "Floor plan included",
+      "Near McCarren Park",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/2d9b87d5a8e4c8ec31e9f154960e6740-full.webp",
+      "https://photos.zillowstatic.com/fp/6b32baa7c1e8af0ece848dbcde75e44b-full.webp",
+      "https://photos.zillowstatic.com/fp/c812f330c05113029b4443284ec3b28a-full.webp",
+      "https://photos.zillowstatic.com/fp/501a7549d099876e1f8878881bf86b2a-full.webp",
+      "https://photos.zillowstatic.com/fp/c26c63399b7b66f4ff5dad58b6844377-full.webp",
+      "https://photos.zillowstatic.com/fp/74ba4b2151302e229c3cb7ace224cb6c-full.webp",
+      "https://photos.zillowstatic.com/fp/7a608d3837bf5d1130ce0e43d93874dd-full.webp",
+      "https://photos.zillowstatic.com/fp/93b851cf65427307f6c66c5f4324258a-full.webp",
+      "https://photos.zillowstatic.com/fp/f60db19439c2e7f2536ab66f8a79f69a-full.webp",
+      "https://photos.zillowstatic.com/fp/f9bcaf8a7dc4628c535afaeb719967c7-full.webp",
+      "https://photos.zillowstatic.com/fp/416c03d561a2924eae71053171300f75-full.webp",
+      "https://photos.zillowstatic.com/fp/54fa1feae48893f4f2dbdfd2d3d28c0c-full.webp",
+      "https://photos.zillowstatic.com/fp/09a15c3bbb3da1183f86bb0b28d7c266-full.webp",
+      "https://photos.zillowstatic.com/fp/d41af0399282fd3e64deb58ef903bb4e-full.webp",
+      "https://photos.zillowstatic.com/fp/370602a15ef0b8d62526a4ae58114894-full.webp",
+      "https://photos.zillowstatic.com/fp/e3309d3d51dfb1d21658ae64ee20e486-full.webp",
+      "https://photos.zillowstatic.com/fp/bb995c8bac6c9e434b7addf8b8b45a65-full.webp",
+      "https://photos.zillowstatic.com/fp/814f0f249a709e08aa343b76b411a831-full.webp",
+      "https://photos.zillowstatic.com/fp/a78dd8ec3a5b203a7ee5708f2ca11861-full.webp",
+      "https://photos.zillowstatic.com/fp/9b615470647fffaf8b16361738cd501c-full.webp",
+      "https://photos.zillowstatic.com/fp/c51bf0a2cd3bcf5c1b51793416fd3b96-full.webp",
+      "https://photos.zillowstatic.com/fp/3bbe5c617f2db65ecfe37986e6bcf043-full.webp",
+      "https://photos.zillowstatic.com/fp/1071e66174292299a4631e36594340e3-full.webp",
+      "https://photos.zillowstatic.com/fp/8ac666a3aed92b567075efc061511616-full.webp",
+      "https://photos.zillowstatic.com/fp/bb8da1055e8f6f6171d49afa527de89e-full.webp",
+      "https://photos.zillowstatic.com/fp/5bab15e9ea3ea5ffc49a1cce4159ca5b-full.webp",
+      "https://photos.zillowstatic.com/fp/5522c189d4f7abf76aaebddb5695500d-full.webp",
+      "https://photos.zillowstatic.com/fp/a9674614b4d2715957cf1be00e40673d-full.webp",
+      "https://photos.zillowstatic.com/fp/956cfe9f9ed49c106110d96dc3d699ac-full.webp",
+      "https://photos.zillowstatic.com/fp/c3cc655a0a3315ed571da0bc3b6a2700-full.webp",
+      "https://photos.zillowstatic.com/fp/623ad2aad6e8a2f10b5600d534eae5ef-full.webp",
+      "https://photos.zillowstatic.com/fp/663d7a454ff434373b02bdb38abb2174-full.webp",
+      "https://photos.zillowstatic.com/fp/b8439c8f49b67059daf6c298b190f206-full.webp",
+      "https://photos.zillowstatic.com/fp/7bcbc584bb77c982412cd34ba42b3d92-full.webp",
+      "https://photos.zillowstatic.com/fp/fe75188e2396cf8c909bb5b8b6211c75-full.webp",
+      "https://photos.zillowstatic.com/fp/75f373ac3177d2f5bef766eb9eeeafa7-full.webp",
+      "https://photos.zillowstatic.com/fp/ff9bd678683e226ef1d3ffbc854b351d-full.webp",
+      "https://photos.zillowstatic.com/fp/d5e136e3d7771126c6d349ef192224d3-full.webp",
+      "https://photos.zillowstatic.com/fp/f6cb519736f03dff4f4b740b5a89d1a6-full.webp",
+      "https://photos.zillowstatic.com/fp/e83feeb042a4ec7077a26d4ad1f52aed-full.webp",
+      "https://photos.zillowstatic.com/fp/4701bf8538a41aae8770108bb52aec44-full.webp",
+      "https://photos.zillowstatic.com/fp/cf4bfad035fb258644f59f11ea994e0b-full.webp",
+      "https://photos.zillowstatic.com/fp/1789ee4491ac69b235fd7f0eb3b18458-full.webp",
+      "https://photos.zillowstatic.com/fp/66dd60ce597a49aa9a0123dd1ac95483-full.webp",
+      "https://photos.zillowstatic.com/fp/d1676a1604ed6ebd1e242663dd4b92cb-full.webp",
+      "https://photos.zillowstatic.com/fp/cd7ff576bbd78c07818ea5bdddae954e-full.webp",
+      "https://photos.zillowstatic.com/fp/a237f515b9ed765ea900974e476e2798-full.webp",
+      "https://photos.zillowstatic.com/fp/c3b7db08a37da13233291fa3fa99bfd4-full.webp",
+      "https://photos.zillowstatic.com/fp/054a721981d3cfc05d60c9fad16038a2-full.webp",
+      "https://photos.zillowstatic.com/fp/e18cdd7d1fb060b66f658b741ca62773-full.webp",
+      "https://photos.zillowstatic.com/fp/c7895929e1dcb0d4dcccd95f90a6cbd0-full.webp",
+      "https://photos.zillowstatic.com/fp/864f68060279be8c275a114491dc8605-full.webp",
+      "https://photos.zillowstatic.com/fp/ec915a926a03febbbcf8c5e42341523f-full.webp",
+      "https://photos.zillowstatic.com/fp/491ee234aac2aad475f09f135e90eaa0-full.webp",
+      "https://photos.zillowstatic.com/fp/be08e0ed499b8c0a966679b3f95b4468-full.webp",
+      "https://photos.zillowstatic.com/fp/e5a4d55f487b5a1e321d10ebdacbc2c2-full.webp",
+      "https://photos.zillowstatic.com/fp/c05f6364a103e4544cfb2162270210f1-full.webp",
+      "https://photos.zillowstatic.com/fp/d7e05500dc66215548c3df3931501b29-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 30,
+        "label": "Walk 9m → Metropolitan Av · G → My office · ~30m"
+      },
+      "gf": {
+        "minutes": 28,
+        "label": "Walk 4m → Bedford Av · L (+1 transfer) → GF's office · ~28m"
+      }
+    }
+  },
+  {
+    "id": "1n4th",
+    "name": "1N4th",
+    "address": "1 North 4th Place, Brooklyn, NY 11249",
+    "neighborhood": "Williamsburg",
+    "lat": 40.7193,
+    "lng": -73.9643,
+    "priceMin": 5312,
+    "priceMax": 5312,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/1n4th-1-north-4th-place-brooklyn/33j",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "~0.65 mi from McCarren Park. Available: Available now. Unit listing photos from StreetEasy.",
+    "highlights": [
+      "Floor plan included",
+      "Near McCarren Park",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Gym"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/d69d9d955727c75c6af50b306b351f3b-full.webp",
+      "https://photos.zillowstatic.com/fp/69bdfd7f66716ee3ff7786345ae1f9a5-full.webp",
+      "https://photos.zillowstatic.com/fp/00b4ed0bc2887172a4cdcb4e86713fcd-full.webp",
+      "https://photos.zillowstatic.com/fp/fd4a887a807598f33ee667722c1d12f6-full.webp",
+      "https://photos.zillowstatic.com/fp/4e7450720d16fde65a0494c5294d8525-full.webp",
+      "https://photos.zillowstatic.com/fp/2d7f68faa9995fe2691e1064c673cb5f-full.webp",
+      "https://photos.zillowstatic.com/fp/eb406032a07d3fcaa06751f5a35a0965-full.webp",
+      "https://photos.zillowstatic.com/fp/8370522cc70a27ecc821a0a616b82c6d-full.webp",
+      "https://photos.zillowstatic.com/fp/bdd2d6a854e21313e1894ca146011537-full.webp",
+      "https://photos.zillowstatic.com/fp/931807fddbe16fd83b1010597383b65a-full.webp",
+      "https://photos.zillowstatic.com/fp/9caa6936c76931d08c8cac8143015d49-full.webp",
+      "https://photos.zillowstatic.com/fp/400fef6e9739f2265aecb216eeef7c95-full.webp",
+      "https://photos.zillowstatic.com/fp/bc384cc761cfbb83f590ee991011c1ee-full.webp",
+      "https://photos.zillowstatic.com/fp/66ad7ec5cc88b450b30b6887f0e0bfb0-full.webp",
+      "https://photos.zillowstatic.com/fp/8ef8511335afd561708880b4e1aad1b3-full.webp",
+      "https://photos.zillowstatic.com/fp/5471629cd0fd504658c2fc8c39d3b399-full.webp",
+      "https://photos.zillowstatic.com/fp/60efca8af44c0b90afed633b19607b58-full.webp",
+      "https://photos.zillowstatic.com/fp/06e61b8bd2c15120d6126ea7ea3d47b0-full.webp",
+      "https://photos.zillowstatic.com/fp/0262b72b127936566622890faf4eb6c2-full.webp",
+      "https://photos.zillowstatic.com/fp/b14c10335bb154ca272119fc96804217-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 42,
+        "label": "Walk 21m → Metropolitan Av · G → My office · ~42m"
+      },
+      "gf": {
+        "minutes": 35,
+        "label": "Walk 11m → Bedford Av · L (+1 transfer) → GF's office · ~35m"
+      }
+    }
+  },
+  {
+    "id": "aliya",
+    "name": "Aliya",
+    "address": "772 Metropolitan Avenue, Brooklyn, NY 11211",
+    "neighborhood": "Williamsburg",
+    "lat": 40.714394,
+    "lng": -73.94326,
+    "priceMin": 4995,
+    "priceMax": 4995,
+    "beds": 1,
+    "baths": 1,
+    "streetEasyUrl": "https://streeteasy.com/building/aliya/4a",
+    "status": "available",
+    "asOf": "2026-11-29",
+    "note": "~0.68 mi from McCarren Park. Available: Available now. Unit listing photos from StreetEasy.",
+    "highlights": [
+      "Floor plan included",
+      "Near McCarren Park",
+      "In-unit washer/dryer",
+      "Dishwasher",
+      "Doorman / concierge",
+      "Outdoor / roof"
+    ],
+    "photoSources": [
+      "https://photos.zillowstatic.com/fp/46a0ca62c92ee08f0848b5b920c6d307-full.webp",
+      "https://photos.zillowstatic.com/fp/57cb74585f43fd21a36a25647e8e402d-full.webp",
+      "https://photos.zillowstatic.com/fp/f15e330939e0a19a29c941384676b057-full.webp",
+      "https://photos.zillowstatic.com/fp/73759395a5cc7dbaeee0cb6422622fc7-full.webp",
+      "https://photos.zillowstatic.com/fp/f8bf343e62cfd54fb1f87dfdaf459846-full.webp",
+      "https://photos.zillowstatic.com/fp/29246a90496af4c85165aae473f13788-full.webp",
+      "https://photos.zillowstatic.com/fp/ab005f8eec2cdbe430af18bc5a9464dc-full.webp"
+    ],
+    "photos": [],
+    "commute": {
+      "me": {
+        "minutes": 31,
+        "label": "Walk 1m → Graham Av · L (+1 transfer) → My office · ~31m"
+      },
+      "gf": {
+        "minutes": 28,
+        "label": "Walk 1m → Graham Av · L (+1 transfer) → GF's office · ~28m"
+      }
+    }
+  }
+]

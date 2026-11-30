@@ -1,0 +1,1385 @@
+{
+  "eagle-west": {
+    "photos": [
+      "images/eagle-west/1.jpg",
+      "images/eagle-west/2.jpg",
+      "images/eagle-west/3.jpg",
+      "images/eagle-west/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/4aad9a6ea25bed6a67cc1c0c3b1c1941-full.webp",
+      "https://photos.zillowstatic.com/fp/f5ddb875034fdc93f0fde52f223453a7-full.webp",
+      "https://photos.zillowstatic.com/fp/714f8099adb4c4b5bccfcd00190fdb37-full.webp",
+      "https://photos.zillowstatic.com/fp/dd34af2fd155f4432c939d533a0f1052-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.142Z",
+    "kinds": [
+      "amenity",
+      "amenity",
+      "exterior",
+      "amenity"
+    ]
+  },
+  "the-dime": {
+    "photos": [
+      "images/the-dime/1.jpg",
+      "images/the-dime/2.jpg",
+      "images/the-dime/3.jpg",
+      "images/the-dime/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/df19717989062e66936d391dc6fb76c5-full.webp",
+      "https://photos.zillowstatic.com/fp/93f73a37b043be81a6e1b071771a145c-full.webp",
+      "https://photos.zillowstatic.com/fp/f5d3f621a102414789e289a69e686b4e-full.webp",
+      "https://photos.zillowstatic.com/fp/6d42084e171a5366e7e1697a173a6999-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.143Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit"
+    ]
+  },
+  "city-tower": {
+    "photos": [
+      "images/city-tower/1.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/233499107971797508e37317bddebfde-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.144Z",
+    "kinds": [
+      "unit"
+    ]
+  },
+  "100-atlantic": {
+    "photos": [
+      "images/100-atlantic/1.jpg",
+      "images/100-atlantic/2.jpg",
+      "images/100-atlantic/3.jpg",
+      "images/100-atlantic/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/599dcfbd0a40a660de47e421e66d8b5b-full.webp",
+      "https://photos.zillowstatic.com/fp/ff6395190a07528300137fb59307d97f-full.webp",
+      "https://photos.zillowstatic.com/fp/a71c6bc5d5ad13b9b3ceb59c95ebaeb7-full.webp",
+      "https://photos.zillowstatic.com/fp/1dbf25ec9dcb3dde78f6fda1eb221400-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.144Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit"
+    ]
+  },
+  "the-fairmont": {
+    "photos": [
+      "images/the-fairmont/1.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/34a5c880dec93a0f9ac35a156b4805b9-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.145Z",
+    "kinds": [
+      "amenity"
+    ]
+  },
+  "the-barclay": {
+    "photos": [
+      "images/the-barclay/1.jpg",
+      "images/the-barclay/4.jpg",
+      "images/the-barclay/3.jpg",
+      "images/the-barclay/2.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/a77aac110c864f16d630b1f8c0308d17-full.webp",
+      "https://photos.zillowstatic.com/fp/4c951e531bb8e8891d35c373cc00ddd0-full.webp",
+      "https://photos.zillowstatic.com/fp/246d893d3d890fc9d539faf697c3940f-full.webp",
+      "https://photos.zillowstatic.com/fp/0622e9b3bed24434ded762361111fb14-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.145Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "amenity"
+    ]
+  },
+  "20-broad": {
+    "photos": [
+      "images/20-broad/1.jpg",
+      "images/20-broad/2.jpg",
+      "images/20-broad/5.jpg",
+      "images/20-broad/3.jpg",
+      "images/20-broad/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/ff3ce741d8b15e75107619c81668009c-full.webp",
+      "https://photos.zillowstatic.com/fp/f21c98c4de88a2e577e26f1fbffffc1d-full.webp",
+      "https://photos.zillowstatic.com/fp/aa1eec56fdb02e08c6389a9dd04a57d2-full.webp",
+      "https://photos.zillowstatic.com/fp/932e188f2d135b85434077bfa7aa0794-full.webp",
+      "https://photos.zillowstatic.com/fp/d410c301fac0bec065f188b8f7bce2c5-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.145Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit"
+    ]
+  },
+  "66-rockwell-place": {
+    "photos": [
+      "images/66-rockwell-place/1.jpg",
+      "images/66-rockwell-place/2.jpg",
+      "images/66-rockwell-place/3.jpg",
+      "images/66-rockwell-place/5.jpg",
+      "images/66-rockwell-place/9.jpg",
+      "images/66-rockwell-place/11.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/238761bf42aed385a7d14dc5b3f04529-full.webp",
+      "https://photos.zillowstatic.com/fp/e2b997389aa51aa713fd66dd776b370c-full.webp",
+      "https://photos.zillowstatic.com/fp/e023f205840deb53ffc0decf6b34d3dc-full.webp",
+      "https://photos.zillowstatic.com/fp/05446712f4bda0005403dce7af918c70-full.webp",
+      "https://photos.zillowstatic.com/fp/ecca199eb3ca781a1673093f4b2a212c-full.webp",
+      "https://photos.zillowstatic.com/fp/f1ec39be681d7e441cd0108bd76af093-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.146Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "475-clermont": {
+    "photos": [
+      "images/475-clermont/1.jpg",
+      "images/475-clermont/3.jpg",
+      "images/475-clermont/4.jpg",
+      "images/475-clermont/5.jpg",
+      "images/475-clermont/6.jpg",
+      "images/475-clermont/7.jpg",
+      "images/475-clermont/8.jpg",
+      "images/475-clermont/9.jpg",
+      "images/475-clermont/10.jpg",
+      "images/475-clermont/11.jpg",
+      "images/475-clermont/13.jpg",
+      "images/475-clermont/18.jpg",
+      "images/475-clermont/19.jpg",
+      "images/475-clermont/20.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/f725848b0997914f88b108963ee2091e-full.webp",
+      "https://photos.zillowstatic.com/fp/65c6eebbbeae52f7cc8e9ef5344ad17d-full.webp",
+      "https://photos.zillowstatic.com/fp/5fe7c463fe8f8dc91605e6d56804855f-full.webp",
+      "https://photos.zillowstatic.com/fp/2e9acbb9d5038dc5303568ff1e328b54-full.webp",
+      "https://photos.zillowstatic.com/fp/58b23ed3a8222dc9e1d5ceda1cab2d1f-full.webp",
+      "https://photos.zillowstatic.com/fp/c8071b8340f41a606ac5ab6301f6072f-full.webp",
+      "https://photos.zillowstatic.com/fp/ccc3cbf7f06aa7565e54b663ba54717c-full.webp",
+      "https://photos.zillowstatic.com/fp/1f494f3b39a14c617937a97d5443ea15-full.webp",
+      "https://photos.zillowstatic.com/fp/477d5d7eec49527db2790b83f26da48b-full.webp",
+      "https://photos.zillowstatic.com/fp/d151bad57f106ee3020e39750e92fd30-full.webp",
+      "https://photos.zillowstatic.com/fp/8e3ba56057cf74922ed5b28aa0e7f1a9-full.webp",
+      "https://photos.zillowstatic.com/fp/7a24de4f0fe9a9500a32faa797d4e660-full.webp",
+      "https://photos.zillowstatic.com/fp/ffa406c64ed5e098a6092ed4578b1c36-full.webp",
+      "https://photos.zillowstatic.com/fp/b89ef7ce60d83d2f680be5231a7c866e-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.147Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-rocklyn": {
+    "photos": [
+      "images/the-rocklyn/1.jpg",
+      "images/the-rocklyn/2.jpg",
+      "images/the-rocklyn/3.jpg",
+      "images/the-rocklyn/4.jpg",
+      "images/the-rocklyn/10.jpg",
+      "images/the-rocklyn/15.jpg",
+      "images/the-rocklyn/18.jpg",
+      "images/the-rocklyn/20.jpg",
+      "images/the-rocklyn/24.jpg",
+      "images/the-rocklyn/26.jpg",
+      "images/the-rocklyn/27.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/5edb420d2e735257017cd5f5d88f8663-full.webp",
+      "https://photos.zillowstatic.com/fp/00cb27809afa0b245930aeca666d5e61-full.webp",
+      "https://photos.zillowstatic.com/fp/03c81742e64b8740e029e045f2954352-full.webp",
+      "https://photos.zillowstatic.com/fp/eedaf3cb634726d3e618e295a02eaa6d-full.webp",
+      "https://photos.zillowstatic.com/fp/2470d18d14610fb3315cbae86fad9213-full.webp",
+      "https://photos.zillowstatic.com/fp/e57b969136603017a2a626bf79e1127a-full.webp",
+      "https://photos.zillowstatic.com/fp/4f8f4d81bc06d6bc9e9a9953b2f55d4a-full.webp",
+      "https://photos.zillowstatic.com/fp/764e4e1a7e86c25b64b381ff4f48e679-full.webp",
+      "https://photos.zillowstatic.com/fp/c44243d6c9f27a7322ca324a2fa92f66-full.webp",
+      "https://photos.zillowstatic.com/fp/7e238b480d0d7da53e504814c2faae14-full.webp",
+      "https://photos.zillowstatic.com/fp/45f4bad50a53a39276057d139312c352-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.147Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "474-henry-street": {
+    "photos": [
+      "images/474-henry-street/1.jpg",
+      "images/474-henry-street/2.jpg",
+      "images/474-henry-street/3.jpg",
+      "images/474-henry-street/4.jpg",
+      "images/474-henry-street/5.jpg",
+      "images/474-henry-street/6.jpg",
+      "images/474-henry-street/7.jpg",
+      "images/474-henry-street/8.jpg",
+      "images/474-henry-street/9.jpg",
+      "images/474-henry-street/10.jpg",
+      "images/474-henry-street/11.jpg",
+      "images/474-henry-street/12.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/13f965c937240caf54de79e434915d8e-full.webp",
+      "https://photos.zillowstatic.com/fp/da5b05830246b2e603d72a2a18981263-full.webp",
+      "https://photos.zillowstatic.com/fp/ffdb1f2e3dd66650769079330c7e5b4f-full.webp",
+      "https://photos.zillowstatic.com/fp/6b50d170dde115efd74daf458332b934-full.webp",
+      "https://photos.zillowstatic.com/fp/8ba9c7a5f535ebd3ee1d2f283aebcfc3-full.webp",
+      "https://photos.zillowstatic.com/fp/92b6a4c298084940a28a5ef536a2c0a9-full.webp",
+      "https://photos.zillowstatic.com/fp/de322791a4157cac5fa218291556b052-full.webp",
+      "https://photos.zillowstatic.com/fp/22a60991784fb05e42f9e34c5d026423-full.webp",
+      "https://photos.zillowstatic.com/fp/a526e2eb7eabfac1799bf70414c2ebf5-full.webp",
+      "https://photos.zillowstatic.com/fp/bcb6885411f4eeb0b8ee5cd4d8747ff7-full.webp",
+      "https://photos.zillowstatic.com/fp/49ce7efcdbc4a5a7d23bae737ad34708-full.webp",
+      "https://photos.zillowstatic.com/fp/95af7dc6f0aaee8d57e27d0d89f9939e-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.147Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-julian": {
+    "photos": [
+      "images/the-julian/1.jpg",
+      "images/the-julian/2.jpg",
+      "images/the-julian/3.jpg",
+      "images/the-julian/4.jpg",
+      "images/the-julian/5.jpg",
+      "images/the-julian/6.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/794ec2f6f20a08148301f9aa82e9daec-full.webp",
+      "https://photos.zillowstatic.com/fp/f5a7f4253d6a02f86d01c573131bd032-full.webp",
+      "https://photos.zillowstatic.com/fp/74d4ce35e4c4b0301a0b091db5ae6611-full.webp",
+      "https://photos.zillowstatic.com/fp/58b5729dae2efbbdcffd18ce429d0c2c-full.webp",
+      "https://photos.zillowstatic.com/fp/d6d78c5ce77029417962dd83c27922d3-full.webp",
+      "https://photos.zillowstatic.com/fp/12ad58487f895ea0dead258bfacad1f1-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.148Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "45-garnet-street": {
+    "photos": [
+      "images/45-garnet-street/1.jpg",
+      "images/45-garnet-street/2.jpg",
+      "images/45-garnet-street/28.jpg",
+      "images/45-garnet-street/3.jpg",
+      "images/45-garnet-street/4.jpg",
+      "images/45-garnet-street/5.jpg",
+      "images/45-garnet-street/6.jpg",
+      "images/45-garnet-street/7.jpg",
+      "images/45-garnet-street/8.jpg",
+      "images/45-garnet-street/9.jpg",
+      "images/45-garnet-street/10.jpg",
+      "images/45-garnet-street/11.jpg",
+      "images/45-garnet-street/12.jpg",
+      "images/45-garnet-street/13.jpg",
+      "images/45-garnet-street/14.jpg",
+      "images/45-garnet-street/15.jpg",
+      "images/45-garnet-street/16.jpg",
+      "images/45-garnet-street/17.jpg",
+      "images/45-garnet-street/18.jpg",
+      "images/45-garnet-street/19.jpg",
+      "images/45-garnet-street/20.jpg",
+      "images/45-garnet-street/21.jpg",
+      "images/45-garnet-street/27.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/8981dfc01e49836b146980b09a8a7369-full.webp",
+      "https://photos.zillowstatic.com/fp/e88d6c1d8097646af31bd8a27c648a7d-full.webp",
+      "https://photos.zillowstatic.com/fp/f930489d679bba96bbbf9da648106645-full.webp",
+      "https://photos.zillowstatic.com/fp/85030581bbebef5193fcdb71505f4147-full.webp",
+      "https://photos.zillowstatic.com/fp/908743343a642272d7972f6261e09061-full.webp",
+      "https://photos.zillowstatic.com/fp/769be752cb7808edf73b9e1f007c98d5-full.webp",
+      "https://photos.zillowstatic.com/fp/8f616312ec6ba635ad3d476394284b81-full.webp",
+      "https://photos.zillowstatic.com/fp/407dbedc450f3452b17079e1c6c9b635-full.webp",
+      "https://photos.zillowstatic.com/fp/8107c0e05791a3e5461803b888846368-full.webp",
+      "https://photos.zillowstatic.com/fp/53ad364680b3b878045dfd1d7b67deab-full.webp",
+      "https://photos.zillowstatic.com/fp/f1eb298c7989111909e02423e10428b7-full.webp",
+      "https://photos.zillowstatic.com/fp/9675377f5290865c4c8e2b22317edae5-full.webp",
+      "https://photos.zillowstatic.com/fp/d39fb06296b51a168bf2406c447b84ae-full.webp",
+      "https://photos.zillowstatic.com/fp/807fc6246f6dee5a4694ec629975e583-full.webp",
+      "https://photos.zillowstatic.com/fp/ccf249c27506874f000706191d63ec21-full.webp",
+      "https://photos.zillowstatic.com/fp/bcca76a1398420dc163ba0d2e0b2654e-full.webp",
+      "https://photos.zillowstatic.com/fp/f3edc55044f4554c0252d8f7a731b6b8-full.webp",
+      "https://photos.zillowstatic.com/fp/3a57269251b808d0687b677f8103f167-full.webp",
+      "https://photos.zillowstatic.com/fp/754169198fdd06d0768a67a579e37fbf-full.webp",
+      "https://photos.zillowstatic.com/fp/e241ca2078c47f2db33dce3c350de65b-full.webp",
+      "https://photos.zillowstatic.com/fp/b2f1a10e4fe509230cedc14f323b0c07-full.webp",
+      "https://photos.zillowstatic.com/fp/960374172e1e3750f97ad29284864cca-full.webp",
+      "https://photos.zillowstatic.com/fp/827290f0f592f3ae6382b3610cd4a956-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.148Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "445-court-street": {
+    "photos": [
+      "images/445-court-street/1.jpg",
+      "images/445-court-street/2.jpg",
+      "images/445-court-street/8.jpg",
+      "images/445-court-street/3.jpg",
+      "images/445-court-street/4.jpg",
+      "images/445-court-street/5.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/2c8b0ea572ea59179152f62fc83c73a2-full.webp",
+      "https://photos.zillowstatic.com/fp/f26bd63a3dd44e034f36be6a15e46e3e-full.webp",
+      "https://photos.zillowstatic.com/fp/fac43fbd5195a8b375c0d70a24fc3633-full.webp",
+      "https://photos.zillowstatic.com/fp/aa64cef93728e8175ccb64ae079ebf6e-full.webp",
+      "https://photos.zillowstatic.com/fp/3fce74b16f2d69184b2723d9b4ed3af0-full.webp",
+      "https://photos.zillowstatic.com/fp/bddc7d023e1c6f981a2839f00b4c3111-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.148Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "414a-clinton-street": {
+    "photos": [
+      "images/414a-clinton-street/1.jpg",
+      "images/414a-clinton-street/2.jpg",
+      "images/414a-clinton-street/3.jpg",
+      "images/414a-clinton-street/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/9ac4100cfd2ddcb21aa711b5c541bc30-full.webp",
+      "https://photos.zillowstatic.com/fp/6e17c9bcc713c56b5402803aced9022a-full.webp",
+      "https://photos.zillowstatic.com/fp/3d720be0ebf95b8f71a7dfcbd7c6e290-full.webp",
+      "https://photos.zillowstatic.com/fp/3bbfe50026a66507ecabd1ada9f601f6-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.148Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "4-1-place": {
+    "photos": [
+      "images/4-1-place/1.jpg",
+      "images/4-1-place/2.jpg",
+      "images/4-1-place/11.jpg",
+      "images/4-1-place/3.jpg",
+      "images/4-1-place/5.jpg",
+      "images/4-1-place/6.jpg",
+      "images/4-1-place/7.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/54728c9d6c0317afa9ad8dbf3d499588-full.webp",
+      "https://photos.zillowstatic.com/fp/bef583ca55dfa9daa973cf1d2fd2b7a9-full.webp",
+      "https://photos.zillowstatic.com/fp/2dd17c3eaf6d3102e442b5098ec2b92f-full.webp",
+      "https://photos.zillowstatic.com/fp/3fdc8a3c2526a1ee34351d908a013c0b-full.webp",
+      "https://photos.zillowstatic.com/fp/7591e7f9ce8112e25029a7187c6a857f-full.webp",
+      "https://photos.zillowstatic.com/fp/e4b520c6473e6e5f86389b4b21cf8897-full.webp",
+      "https://photos.zillowstatic.com/fp/552b892a0c78028c2fa49caefaf37b59-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.149Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "dwtn-67-prince-street": {
+    "photos": [
+      "images/dwtn-67-prince-street/1.jpg",
+      "images/dwtn-67-prince-street/2.jpg",
+      "images/dwtn-67-prince-street/46.jpg",
+      "images/dwtn-67-prince-street/3.jpg",
+      "images/dwtn-67-prince-street/4.jpg",
+      "images/dwtn-67-prince-street/5.jpg",
+      "images/dwtn-67-prince-street/7.jpg",
+      "images/dwtn-67-prince-street/8.jpg",
+      "images/dwtn-67-prince-street/9.jpg",
+      "images/dwtn-67-prince-street/10.jpg",
+      "images/dwtn-67-prince-street/11.jpg",
+      "images/dwtn-67-prince-street/13.jpg",
+      "images/dwtn-67-prince-street/22.jpg",
+      "images/dwtn-67-prince-street/23.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/9540eb37ce1955a91cc470979b749326-full.webp",
+      "https://photos.zillowstatic.com/fp/2d165d3fd5621ec717330e03feb4011a-full.webp",
+      "https://photos.zillowstatic.com/fp/5072a2981f120be008f2a6a8237fd905-full.webp",
+      "https://photos.zillowstatic.com/fp/c6e68e3efdd1fda7a5abe27caf257d9a-full.webp",
+      "https://photos.zillowstatic.com/fp/e3635936c9e3d28ed718c2eadd853684-full.webp",
+      "https://photos.zillowstatic.com/fp/4259a51d7674849718571ff190751c73-full.webp",
+      "https://photos.zillowstatic.com/fp/30e66130755d915f7d0b3e45d5d73170-full.webp",
+      "https://photos.zillowstatic.com/fp/58893cdfab0d8f02a4e58d8ff7472d7a-full.webp",
+      "https://photos.zillowstatic.com/fp/1ddafa05532b58c06fe2f3d3a4cb893a-full.webp",
+      "https://photos.zillowstatic.com/fp/d4e6af21a12d2ce1d37837423b2493d6-full.webp",
+      "https://photos.zillowstatic.com/fp/05724b53515345f869b932946d254ea4-full.webp",
+      "https://photos.zillowstatic.com/fp/f3d971dfd1f4261d8bef9d7aff493958-full.webp",
+      "https://photos.zillowstatic.com/fp/f10ecbe3ef60c77bc28e222e6a92b84e-full.webp",
+      "https://photos.zillowstatic.com/fp/172608ad3c4160910c97af8ddf31020d-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.150Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "505-state-street": {
+    "photos": [
+      "images/505-state-street/1.jpg",
+      "images/505-state-street/2.jpg",
+      "images/505-state-street/3.jpg",
+      "images/505-state-street/4.jpg",
+      "images/505-state-street/11.jpg",
+      "images/505-state-street/12.jpg",
+      "images/505-state-street/18.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/033e484b8871ff9022536894a85db8c5-full.webp",
+      "https://photos.zillowstatic.com/fp/b601cba6f02c160b5b57ad336007ca12-full.webp",
+      "https://photos.zillowstatic.com/fp/6d700771fd3b8a4d5b32f3b2f0668a97-full.webp",
+      "https://photos.zillowstatic.com/fp/7d1bf7ce1d32d2b4c44ce9be8026e683-full.webp",
+      "https://photos.zillowstatic.com/fp/9721057f7b1339b88a7f080b7e0eb0f6-full.webp",
+      "https://photos.zillowstatic.com/fp/4e0422ec646902de8c89b969aaf434a9-full.webp",
+      "https://photos.zillowstatic.com/fp/208895889f727b2b9511cfad1f62a733-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.151Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "60-duffield-street": {
+    "photos": [
+      "images/60-duffield-street/1.jpg",
+      "images/60-duffield-street/2.jpg",
+      "images/60-duffield-street/15.jpg",
+      "images/60-duffield-street/3.jpg",
+      "images/60-duffield-street/4.jpg",
+      "images/60-duffield-street/5.jpg",
+      "images/60-duffield-street/6.jpg",
+      "images/60-duffield-street/7.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/9044cda375325e279099cc0a177e7235-full.webp",
+      "https://photos.zillowstatic.com/fp/f5b5d9710c42f821378ff1cb80bbed9d-full.webp",
+      "https://photos.zillowstatic.com/fp/3f4709743e42a77a4946af438bfcbd82-full.webp",
+      "https://photos.zillowstatic.com/fp/a311dcbb03b160e076973aef928b9a1f-full.webp",
+      "https://photos.zillowstatic.com/fp/924acb6bd9ad3983f4a2b03fb0b65423-full.webp",
+      "https://photos.zillowstatic.com/fp/11720cd0b5c47fc624f3884013fcbcc7-full.webp",
+      "https://photos.zillowstatic.com/fp/e59f72309cd774f6c01135a73242775c-full.webp",
+      "https://photos.zillowstatic.com/fp/6d3b07566214d89b9c5651778bbc3d92-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.151Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-fleet-106-fleet-place": {
+    "photos": [
+      "images/the-fleet-106-fleet-place/2.jpg",
+      "images/the-fleet-106-fleet-place/3.jpg",
+      "images/the-fleet-106-fleet-place/4.jpg",
+      "images/the-fleet-106-fleet-place/5.jpg",
+      "images/the-fleet-106-fleet-place/8.jpg",
+      "images/the-fleet-106-fleet-place/17.jpg",
+      "images/the-fleet-106-fleet-place/18.jpg",
+      "images/the-fleet-106-fleet-place/19.jpg",
+      "images/the-fleet-106-fleet-place/23.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/647e7a58790d2babac97c7b3da9c0006-full.webp",
+      "https://photos.zillowstatic.com/fp/0a5d7c7e8daf1f5f201da0f0ad01d78c-full.webp",
+      "https://photos.zillowstatic.com/fp/1f3ef659dc1194355e30887a4dec1730-full.webp",
+      "https://photos.zillowstatic.com/fp/2d5a4f48c4d25e2ff487d0c7e780c308-full.webp",
+      "https://photos.zillowstatic.com/fp/876d570fd9219930a2b1ed233f751d31-full.webp",
+      "https://photos.zillowstatic.com/fp/aefacc93ff964e77e9a22a78075fd417-full.webp",
+      "https://photos.zillowstatic.com/fp/2d611b9ba9544493315cb2414c8d4f0f-full.webp",
+      "https://photos.zillowstatic.com/fp/f0486ba065f9b4fd9fe9582400280a28-full.webp",
+      "https://photos.zillowstatic.com/fp/a855927fdcc4fe4139df5c501ffcdff9-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.151Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "420-kent-avenue": {
+    "photos": [
+      "images/420-kent-avenue/1.jpg",
+      "images/420-kent-avenue/2.jpg",
+      "images/420-kent-avenue/35.jpg",
+      "images/420-kent-avenue/3.jpg",
+      "images/420-kent-avenue/4.jpg",
+      "images/420-kent-avenue/6.jpg",
+      "images/420-kent-avenue/7.jpg",
+      "images/420-kent-avenue/9.jpg",
+      "images/420-kent-avenue/10.jpg",
+      "images/420-kent-avenue/11.jpg",
+      "images/420-kent-avenue/12.jpg",
+      "images/420-kent-avenue/13.jpg",
+      "images/420-kent-avenue/14.jpg",
+      "images/420-kent-avenue/19.jpg",
+      "images/420-kent-avenue/21.jpg",
+      "images/420-kent-avenue/22.jpg",
+      "images/420-kent-avenue/23.jpg",
+      "images/420-kent-avenue/28.jpg",
+      "images/420-kent-avenue/29.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/2448a428d6ef5580d044dea754de0883-full.webp",
+      "https://photos.zillowstatic.com/fp/cbb6ed377f0e22e7fa9bd8e2fbe543fa-full.webp",
+      "https://photos.zillowstatic.com/fp/82e3607ff9b6e9451317b90ba818a9b6-full.webp",
+      "https://photos.zillowstatic.com/fp/52972904029cc7191c4c0de7159ca741-full.webp",
+      "https://photos.zillowstatic.com/fp/e89ce0bc55af6328f68f0bb6255097da-full.webp",
+      "https://photos.zillowstatic.com/fp/755dc093c242090e487c8d6ec00ed6eb-full.webp",
+      "https://photos.zillowstatic.com/fp/9a187aa09840f6ccb7df7e844f5f5b58-full.webp",
+      "https://photos.zillowstatic.com/fp/cb23fa689e1709a63559ea2e79199655-full.webp",
+      "https://photos.zillowstatic.com/fp/f4abecdf2b656975fdd707b8294932a8-full.webp",
+      "https://photos.zillowstatic.com/fp/a36cd26cb90c39aee33a0ff6582e3991-full.webp",
+      "https://photos.zillowstatic.com/fp/1fcbf9cf27c06f49ca792781aa4413ab-full.webp",
+      "https://photos.zillowstatic.com/fp/de154ce3b3c399260f5309b73d5e9764-full.webp",
+      "https://photos.zillowstatic.com/fp/73512f58f603a7718d2da95f0f6e5203-full.webp",
+      "https://photos.zillowstatic.com/fp/006a4b13b76f0c45061319d6d7d70671-full.webp",
+      "https://photos.zillowstatic.com/fp/67d1a7c660d1bbad9c0a22b4668f756d-full.webp",
+      "https://photos.zillowstatic.com/fp/152c443ccd23745cb9c2bad91a2421e7-full.webp",
+      "https://photos.zillowstatic.com/fp/e0aced920d2002f025d2f44637b34e0e-full.webp",
+      "https://photos.zillowstatic.com/fp/174d2b80523d7e7953de4627e73627f0-full.webp",
+      "https://photos.zillowstatic.com/fp/1d6f7c0e9fbeec494be16a0968d52201-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.152Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "66-ainslie-street": {
+    "photos": [
+      "images/66-ainslie-street/1.jpg",
+      "images/66-ainslie-street/2.jpg",
+      "images/66-ainslie-street/3.jpg",
+      "images/66-ainslie-street/4.jpg",
+      "images/66-ainslie-street/5.jpg",
+      "images/66-ainslie-street/6.jpg",
+      "images/66-ainslie-street/7.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/352fa26b7ccb0854343d88e8c4bf07e3-full.webp",
+      "https://photos.zillowstatic.com/fp/e119663be5f54cd2f7e868da51594e15-full.webp",
+      "https://photos.zillowstatic.com/fp/7301baf2fce80c7831699420974defe8-full.webp",
+      "https://photos.zillowstatic.com/fp/2e8c781ebe3f5b990a847a2f8ea71d22-full.webp",
+      "https://photos.zillowstatic.com/fp/907481e99aaff45ff5ba7b9859c9a6aa-full.webp",
+      "https://photos.zillowstatic.com/fp/eca2c9d65ad266860f178376b89b111c-full.webp",
+      "https://photos.zillowstatic.com/fp/0019c8f63fce6d8d2146d7ac6f8ff5ef-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.152Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "lorimer-house": {
+    "photos": [
+      "images/lorimer-house/1.jpg",
+      "images/lorimer-house/2.jpg",
+      "images/lorimer-house/3.jpg",
+      "images/lorimer-house/4.jpg",
+      "images/lorimer-house/5.jpg",
+      "images/lorimer-house/6.jpg",
+      "images/lorimer-house/7.jpg",
+      "images/lorimer-house/8.jpg",
+      "images/lorimer-house/9.jpg",
+      "images/lorimer-house/10.jpg",
+      "images/lorimer-house/16.jpg",
+      "images/lorimer-house/21.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/b2468df9409ef63dd078742be2275ac1-full.webp",
+      "https://photos.zillowstatic.com/fp/f843521ca0a639fc322c517bae5993b4-full.webp",
+      "https://photos.zillowstatic.com/fp/8f5409235ae4d15a89a4d830e78957e4-full.webp",
+      "https://photos.zillowstatic.com/fp/5543a4631a84165b581ca4f1881172bc-full.webp",
+      "https://photos.zillowstatic.com/fp/9dc5bd87d587680c00ef2e2426287ef5-full.webp",
+      "https://photos.zillowstatic.com/fp/4e257392c5aa118bac12e8a8ec7b97c4-full.webp",
+      "https://photos.zillowstatic.com/fp/d82e068779cd7bb599e560e4288e6f1c-full.webp",
+      "https://photos.zillowstatic.com/fp/18daa7ff937fddfd3c8030dc4dee9428-full.webp",
+      "https://photos.zillowstatic.com/fp/304a576570ef4797922c9598df89ef10-full.webp",
+      "https://photos.zillowstatic.com/fp/d1d9e8d0fe003ccbbc23b79cc20fd22c-full.webp",
+      "https://photos.zillowstatic.com/fp/923304b960b01e89c42db2b11f77d79f-full.webp",
+      "https://photos.zillowstatic.com/fp/0513baffb27e5f01a8e3c03f893c214d-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.153Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "312-broadway": {
+    "photos": [
+      "images/312-broadway/3.jpg",
+      "images/312-broadway/4.jpg",
+      "images/312-broadway/11.jpg",
+      "images/312-broadway/6.jpg",
+      "images/312-broadway/7.jpg",
+      "images/312-broadway/8.jpg",
+      "images/312-broadway/9.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/2cf87b0ca893df94c5d206317cb57f8a-full.webp",
+      "https://photos.zillowstatic.com/fp/a03ba5aca49a31a3ea0a066e69e082d9-full.webp",
+      "https://photos.zillowstatic.com/fp/53724343f6b53b5b0325fb825827c75f-full.webp",
+      "https://photos.zillowstatic.com/fp/a7e724357444f907de59353a9e6ec2ba-full.webp",
+      "https://photos.zillowstatic.com/fp/ebc38fd6c95f0139127d4e9854d8dfcc-full.webp",
+      "https://photos.zillowstatic.com/fp/4740d41bd047261e7fb2f4e22d24f39b-full.webp",
+      "https://photos.zillowstatic.com/fp/5cf351eb6c14c54a75b690966771d7b6-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.153Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-bellslip": {
+    "photos": [
+      "images/the-bellslip/3.jpg",
+      "images/the-bellslip/4.jpg",
+      "images/the-bellslip/6.jpg",
+      "images/the-bellslip/7.jpg",
+      "images/the-bellslip/8.jpg",
+      "images/the-bellslip/9.jpg",
+      "images/the-bellslip/10.jpg",
+      "images/the-bellslip/13.jpg",
+      "images/the-bellslip/21.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/5bff701f83fa597388d3b65539755217-full.webp",
+      "https://photos.zillowstatic.com/fp/eebdd2b2fbeacd71a0c1c1abb6d89c7f-full.webp",
+      "https://photos.zillowstatic.com/fp/c3f56c1722d69de799a8bc0122bedf66-full.webp",
+      "https://photos.zillowstatic.com/fp/6f6a3cf80de0d0f3cbef2f6be7838c45-full.webp",
+      "https://photos.zillowstatic.com/fp/2270c3fb97ec09626380a3c706623ba2-full.webp",
+      "https://photos.zillowstatic.com/fp/67ae84694ec3018590bf741b89294aa0-full.webp",
+      "https://photos.zillowstatic.com/fp/3f5abd34c293556fc95281c284221d2d-full.webp",
+      "https://photos.zillowstatic.com/fp/75f51a69f06a2a1f71487aa1fbda6349-full.webp",
+      "https://photos.zillowstatic.com/fp/dc0bd6ba0a103e09457c0c753237e5f7-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.154Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-riverie": {
+    "photos": [
+      "images/the-riverie/1.jpg",
+      "images/the-riverie/3.jpg",
+      "images/the-riverie/5.jpg",
+      "images/the-riverie/6.jpg",
+      "images/the-riverie/10.jpg",
+      "images/the-riverie/14.jpg",
+      "images/the-riverie/15.jpg",
+      "images/the-riverie/21.jpg",
+      "images/the-riverie/22.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/7c89f2d82f23cc0594875a763c816e14-full.webp",
+      "https://photos.zillowstatic.com/fp/3f1169678b62ddc1e764d625a676f782-full.webp",
+      "https://photos.zillowstatic.com/fp/e05d42707c304710fcfc69b4e39bc4fe-full.webp",
+      "https://photos.zillowstatic.com/fp/6c1973cbfb28a733983dcb5304c6dc59-full.webp",
+      "https://photos.zillowstatic.com/fp/3b0e0401d043d3104251edb4339870b0-full.webp",
+      "https://photos.zillowstatic.com/fp/e0bc83d4459d1b328dfbe3b2a3870168-full.webp",
+      "https://photos.zillowstatic.com/fp/2d6c8a32d4b1297e6abaac2308ce39af-full.webp",
+      "https://photos.zillowstatic.com/fp/42ce2fc45c923f6bd9a5144f09923efc-full.webp",
+      "https://photos.zillowstatic.com/fp/6a89f02ffb4884bcfd612d7ca2e96542-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.154Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-dupont": {
+    "photos": [
+      "images/the-dupont/4.jpg",
+      "images/the-dupont/5.jpg",
+      "images/the-dupont/6.jpg",
+      "images/the-dupont/7.jpg",
+      "images/the-dupont/11.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/e8645b782ff3a2cde39ffb039ae251d7-full.webp",
+      "https://photos.zillowstatic.com/fp/25cfda3dca21b9c972e7ce8e0b3b13bd-full.webp",
+      "https://photos.zillowstatic.com/fp/e3c525500774a39e666e44d661b9f274-full.webp",
+      "https://photos.zillowstatic.com/fp/659f7db88bcffddbae26b5ad23161f14-full.webp",
+      "https://photos.zillowstatic.com/fp/42511922db1f1ef2685059df5ecdf88d-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.155Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-monterey-175-east-96-street": {
+    "photos": [
+      "images/the-monterey-175-east-96-street/2.jpg",
+      "images/the-monterey-175-east-96-street/3.jpg",
+      "images/the-monterey-175-east-96-street/1.jpg",
+      "images/the-monterey-175-east-96-street/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/3ec71bf0d182cc5d51e74e0d9f43c223-full.webp",
+      "https://photos.zillowstatic.com/fp/5923b4e3c52957f7c2154442d35dc58d-full.webp",
+      "https://photos.zillowstatic.com/fp/769bc4f18acf593ef1ceffc9c93a6779-full.webp",
+      "https://photos.zillowstatic.com/fp/7531af6c3449abe684a54bcab380e2be-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.155Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "amenity",
+      "amenity"
+    ]
+  },
+  "normandie-court": {
+    "photos": [
+      "images/normandie-court/1.jpg",
+      "images/normandie-court/2.jpg",
+      "images/normandie-court/15.jpg",
+      "images/normandie-court/16.jpg",
+      "images/normandie-court/3.jpg",
+      "images/normandie-court/4.jpg",
+      "images/normandie-court/8.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/f5ebc237b8c5e886d2d8cd4c689213c1-full.webp",
+      "https://photos.zillowstatic.com/fp/1f6daccff1d3977a2d8c240722bb6b22-full.webp",
+      "https://photos.zillowstatic.com/fp/5150506038a3d5eb45f08b560e6fe401-full.webp",
+      "https://photos.zillowstatic.com/fp/da5bc22d40b20a8dfb157acbf184a890-full.webp",
+      "https://photos.zillowstatic.com/fp/e89b22b04f7b20679b25ba02666e3b36-full.webp",
+      "https://photos.zillowstatic.com/fp/bb286bc08d32748f6cd206f4701a1deb-full.webp",
+      "https://photos.zillowstatic.com/fp/879e981695926cc69633b294b2118027-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.155Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "the-brittany": {
+    "photos": [
+      "images/the-brittany/1.jpg",
+      "images/the-brittany/2.jpg",
+      "images/the-brittany/3.jpg",
+      "images/the-brittany/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/cb77e0c72438a1b8679c7bc9aeb5bb6c-full.webp",
+      "https://photos.zillowstatic.com/fp/63fc517197b8c164a01fd2337cd35777-full.webp",
+      "https://photos.zillowstatic.com/fp/c76cee7f6f96e46d2b4a5bb0b5918376-full.webp",
+      "https://photos.zillowstatic.com/fp/b578c60bb532fe291990689869b8ea8d-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.156Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "amenity",
+      "amenity"
+    ]
+  },
+  "225-east-63rd-street": {
+    "photos": [
+      "images/225-east-63rd-street/1.jpg",
+      "images/225-east-63rd-street/2.jpg",
+      "images/225-east-63rd-street/3.jpg",
+      "images/225-east-63rd-street/4.jpg",
+      "images/225-east-63rd-street/5.jpg",
+      "images/225-east-63rd-street/6.jpg",
+      "images/225-east-63rd-street/7.jpg",
+      "images/225-east-63rd-street/8.jpg",
+      "images/225-east-63rd-street/11.jpg",
+      "images/225-east-63rd-street/14.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/4d509c79f943211345e9284e963efc0f-full.webp",
+      "https://photos.zillowstatic.com/fp/94aba6c5bf0564d6826b3956bc36a405-full.webp",
+      "https://photos.zillowstatic.com/fp/36624e13c25924ee9fbcc2ca76a3089a-full.webp",
+      "https://photos.zillowstatic.com/fp/5b008ff4eac8dbc8b343392e4ee98636-full.webp",
+      "https://photos.zillowstatic.com/fp/a3e27db4dd3535ed72e7349cdd58f8d9-full.webp",
+      "https://photos.zillowstatic.com/fp/173ac3a25db549bf3b7163c4b758e37c-full.webp",
+      "https://photos.zillowstatic.com/fp/402655fcb772265b5c09cf4806d0e542-full.webp",
+      "https://photos.zillowstatic.com/fp/0cc51570268dadb0220c2df2aa232f8f-full.webp",
+      "https://photos.zillowstatic.com/fp/f0c1b0228b3afe8cb30506b08f26e26c-full.webp",
+      "https://photos.zillowstatic.com/fp/e14a62a47aef8eb37391f5be6e6050f4-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.156Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "100-maiden-lane": {
+    "photos": [
+      "images/100-maiden-lane/2.jpg",
+      "images/100-maiden-lane/3.jpg",
+      "images/100-maiden-lane/17.jpg",
+      "images/100-maiden-lane/4.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/8486c6cc14b8bda36c3d2bbb893134ab-full.webp",
+      "https://photos.zillowstatic.com/fp/a1c590a0795a5b2aa1bb39feb69d42eb-full.webp",
+      "https://photos.zillowstatic.com/fp/dec259695ad21c78b0e392ce1436839d-full.webp",
+      "https://photos.zillowstatic.com/fp/1526d0c60627bffb65f805209db05ce7-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.156Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit"
+    ]
+  },
+  "2-gold-street": {
+    "photos": [
+      "images/2-gold-street/10.jpg",
+      "images/2-gold-street/12.jpg",
+      "images/2-gold-street/14.jpg",
+      "images/2-gold-street/15.jpg",
+      "images/2-gold-street/17.jpg",
+      "images/2-gold-street/18.jpg",
+      "images/2-gold-street/19.jpg",
+      "images/2-gold-street/20.jpg",
+      "images/2-gold-street/21.jpg",
+      "images/2-gold-street/22.jpg",
+      "images/2-gold-street/23.jpg",
+      "images/2-gold-street/24.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/9d3d6423854c1b924bd2a88d560a4778-full.webp",
+      "https://photos.zillowstatic.com/fp/f21de9a88d28960d722822bcf343cbab-full.webp",
+      "https://photos.zillowstatic.com/fp/5546ddf03c7dd7b2e287e73c7ac84b83-full.webp",
+      "https://photos.zillowstatic.com/fp/670380beaf1baffa3dd4b1dd138e5bbf-full.webp",
+      "https://photos.zillowstatic.com/fp/e0c33d10d72e820089bcb4fc894aad2d-full.webp",
+      "https://photos.zillowstatic.com/fp/99a46d005863509a7e69f9eae243a842-full.webp",
+      "https://photos.zillowstatic.com/fp/0136b4dfd1128bb7c4928f52d476a2f2-full.webp",
+      "https://photos.zillowstatic.com/fp/8d12efc753c772cdafe10e8c2912a09f-full.webp",
+      "https://photos.zillowstatic.com/fp/7dc1eba4718e9f07ba3d31bfebfbe595-full.webp",
+      "https://photos.zillowstatic.com/fp/1636ea84ccc7be54a80900d37d9a588d-full.webp",
+      "https://photos.zillowstatic.com/fp/fc797c728d6c6e77897ed1c921c84f95-full.webp",
+      "https://photos.zillowstatic.com/fp/8decb4d22c7ce151384b700b6a410154-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.157Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "15-cliff": {
+    "photos": [
+      "images/15-cliff/1.jpg",
+      "images/15-cliff/2.jpg",
+      "images/15-cliff/3.jpg",
+      "images/15-cliff/4.jpg",
+      "images/15-cliff/5.jpg",
+      "images/15-cliff/6.jpg",
+      "images/15-cliff/7.jpg",
+      "images/15-cliff/8.jpg",
+      "images/15-cliff/16.jpg",
+      "images/15-cliff/17.jpg",
+      "images/15-cliff/18.jpg",
+      "images/15-cliff/23.jpg",
+      "images/15-cliff/24.jpg",
+      "images/15-cliff/25.jpg",
+      "images/15-cliff/26.jpg",
+      "images/15-cliff/27.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/512fa3e70ce9a128f7a5d0b280ed39c7-full.webp",
+      "https://photos.zillowstatic.com/fp/6541b548b216f814ff07ab3af7141914-full.webp",
+      "https://photos.zillowstatic.com/fp/2325e95276fec052d4603ed432207e86-full.webp",
+      "https://photos.zillowstatic.com/fp/2a575011544699ef4a79dac95d53e20c-full.webp",
+      "https://photos.zillowstatic.com/fp/4b0835d861bad2a18a32c8aab4a73d35-full.webp",
+      "https://photos.zillowstatic.com/fp/d63b630fa5e71b3920b15cc0c0ced900-full.webp",
+      "https://photos.zillowstatic.com/fp/cbb4f039a016db38054ef7b80dac6159-full.webp",
+      "https://photos.zillowstatic.com/fp/1b80af216cfeac0567bfb23f0f5b6f66-full.webp",
+      "https://photos.zillowstatic.com/fp/b546cb4bc7147195a894b80bbc42313a-full.webp",
+      "https://photos.zillowstatic.com/fp/187c603ba94568d984552ce7c886358e-full.webp",
+      "https://photos.zillowstatic.com/fp/3df5ea8b7b44c03248431204a10642c3-full.webp",
+      "https://photos.zillowstatic.com/fp/a7a9da0b5c9a391fc9b95f35eff1895e-full.webp",
+      "https://photos.zillowstatic.com/fp/2924373d629b894df6a6c187a8c5d6f0-full.webp",
+      "https://photos.zillowstatic.com/fp/0947b025c21259f3981d6a794a8ff4a4-full.webp",
+      "https://photos.zillowstatic.com/fp/476f302cfb230104fe994d123649f894-full.webp",
+      "https://photos.zillowstatic.com/fp/1b3688e7d0f554da4a503d8d3f45fe08-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.158Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "118-bedford": {
+    "photos": [
+      "images/118-bedford/1.jpg",
+      "images/118-bedford/2.jpg",
+      "images/118-bedford/4.jpg",
+      "images/118-bedford/5.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/5835ceb4eb2699b4d07860842f982f46-full.webp",
+      "https://photos.zillowstatic.com/fp/3b1825eb56d5b28fb610c79785dd944b-full.webp",
+      "https://photos.zillowstatic.com/fp/11e787b86211f16f9e0cc09b0a25ef82-full.webp",
+      "https://photos.zillowstatic.com/fp/20a3ab5acd9a5d1ab0eda5b1f86a497f-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.158Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "163-richardson": {
+    "photos": [
+      "images/163-richardson/1.jpg",
+      "images/163-richardson/2.jpg",
+      "images/163-richardson/3.jpg",
+      "images/163-richardson/4.jpg",
+      "images/163-richardson/5.jpg",
+      "images/163-richardson/6.jpg",
+      "images/163-richardson/7.jpg",
+      "images/163-richardson/8.jpg",
+      "images/163-richardson/9.jpg",
+      "images/163-richardson/10.jpg",
+      "images/163-richardson/11.jpg",
+      "images/163-richardson/12.jpg",
+      "images/163-richardson/13.jpg",
+      "images/163-richardson/14.jpg",
+      "images/163-richardson/15.jpg",
+      "images/163-richardson/16.jpg",
+      "images/163-richardson/17.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/3c98ba972647a6ae0305f4540e009ca2-full.webp",
+      "https://photos.zillowstatic.com/fp/ba0fc1acc569af3315729f6223361989-full.webp",
+      "https://photos.zillowstatic.com/fp/8cb965be830f6e4e051fe2474315e00f-full.webp",
+      "https://photos.zillowstatic.com/fp/dac767a3e3249e54762ca895a7b80c1f-full.webp",
+      "https://photos.zillowstatic.com/fp/9bed0e1d02e4e757263fa8f5fec354b9-full.webp",
+      "https://photos.zillowstatic.com/fp/3d5891115353c134822fbac77fb1ede6-full.webp",
+      "https://photos.zillowstatic.com/fp/4fbba7085c4a78e90321a12672d7f049-full.webp",
+      "https://photos.zillowstatic.com/fp/f79b9b846b56c3aa27c8e9c8a99860f1-full.webp",
+      "https://photos.zillowstatic.com/fp/f7ada1eb30e3c4cf5993a264bd805cbb-full.webp",
+      "https://photos.zillowstatic.com/fp/fadbc3f82243fda372299787c2f2659c-full.webp",
+      "https://photos.zillowstatic.com/fp/2fc228b8cec5aaebcff5a2b0541395e9-full.webp",
+      "https://photos.zillowstatic.com/fp/750158c88bd83723606442595da93219-full.webp",
+      "https://photos.zillowstatic.com/fp/728ef3cf4f10d5492b6c84545d9b311e-full.webp",
+      "https://photos.zillowstatic.com/fp/feabc7ae388ff9acd7463c80e9d69bdf-full.webp",
+      "https://photos.zillowstatic.com/fp/7d31f5d2f6971d7697f3c376dd9e073f-full.webp",
+      "https://photos.zillowstatic.com/fp/d9e72be497a26f27e0d8fa3229fb5b5d-full.webp",
+      "https://photos.zillowstatic.com/fp/7a38088d68630826e0232f0fab73de60-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.158Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "atelier-williamsburg": {
+    "photos": [
+      "images/atelier-williamsburg/7.jpg",
+      "images/atelier-williamsburg/8.jpg",
+      "images/atelier-williamsburg/58.jpg",
+      "images/atelier-williamsburg/9.jpg",
+      "images/atelier-williamsburg/10.jpg",
+      "images/atelier-williamsburg/11.jpg",
+      "images/atelier-williamsburg/12.jpg",
+      "images/atelier-williamsburg/13.jpg",
+      "images/atelier-williamsburg/14.jpg",
+      "images/atelier-williamsburg/15.jpg",
+      "images/atelier-williamsburg/16.jpg",
+      "images/atelier-williamsburg/17.jpg",
+      "images/atelier-williamsburg/18.jpg",
+      "images/atelier-williamsburg/19.jpg",
+      "images/atelier-williamsburg/20.jpg",
+      "images/atelier-williamsburg/21.jpg",
+      "images/atelier-williamsburg/22.jpg",
+      "images/atelier-williamsburg/23.jpg",
+      "images/atelier-williamsburg/24.jpg",
+      "images/atelier-williamsburg/25.jpg",
+      "images/atelier-williamsburg/27.jpg",
+      "images/atelier-williamsburg/31.jpg",
+      "images/atelier-williamsburg/38.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/7a608d3837bf5d1130ce0e43d93874dd-full.webp",
+      "https://photos.zillowstatic.com/fp/93b851cf65427307f6c66c5f4324258a-full.webp",
+      "https://photos.zillowstatic.com/fp/d7e05500dc66215548c3df3931501b29-full.webp",
+      "https://photos.zillowstatic.com/fp/f60db19439c2e7f2536ab66f8a79f69a-full.webp",
+      "https://photos.zillowstatic.com/fp/f9bcaf8a7dc4628c535afaeb719967c7-full.webp",
+      "https://photos.zillowstatic.com/fp/416c03d561a2924eae71053171300f75-full.webp",
+      "https://photos.zillowstatic.com/fp/54fa1feae48893f4f2dbdfd2d3d28c0c-full.webp",
+      "https://photos.zillowstatic.com/fp/09a15c3bbb3da1183f86bb0b28d7c266-full.webp",
+      "https://photos.zillowstatic.com/fp/d41af0399282fd3e64deb58ef903bb4e-full.webp",
+      "https://photos.zillowstatic.com/fp/370602a15ef0b8d62526a4ae58114894-full.webp",
+      "https://photos.zillowstatic.com/fp/e3309d3d51dfb1d21658ae64ee20e486-full.webp",
+      "https://photos.zillowstatic.com/fp/bb995c8bac6c9e434b7addf8b8b45a65-full.webp",
+      "https://photos.zillowstatic.com/fp/814f0f249a709e08aa343b76b411a831-full.webp",
+      "https://photos.zillowstatic.com/fp/a78dd8ec3a5b203a7ee5708f2ca11861-full.webp",
+      "https://photos.zillowstatic.com/fp/9b615470647fffaf8b16361738cd501c-full.webp",
+      "https://photos.zillowstatic.com/fp/c51bf0a2cd3bcf5c1b51793416fd3b96-full.webp",
+      "https://photos.zillowstatic.com/fp/3bbe5c617f2db65ecfe37986e6bcf043-full.webp",
+      "https://photos.zillowstatic.com/fp/1071e66174292299a4631e36594340e3-full.webp",
+      "https://photos.zillowstatic.com/fp/8ac666a3aed92b567075efc061511616-full.webp",
+      "https://photos.zillowstatic.com/fp/bb8da1055e8f6f6171d49afa527de89e-full.webp",
+      "https://photos.zillowstatic.com/fp/5522c189d4f7abf76aaebddb5695500d-full.webp",
+      "https://photos.zillowstatic.com/fp/623ad2aad6e8a2f10b5600d534eae5ef-full.webp",
+      "https://photos.zillowstatic.com/fp/d5e136e3d7771126c6d349ef192224d3-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.159Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "1n4th": {
+    "photos": [
+      "images/1n4th/1.jpg",
+      "images/1n4th/3.jpg",
+      "images/1n4th/20.jpg",
+      "images/1n4th/10.jpg",
+      "images/1n4th/14.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/d69d9d955727c75c6af50b306b351f3b-full.webp",
+      "https://photos.zillowstatic.com/fp/00b4ed0bc2887172a4cdcb4e86713fcd-full.webp",
+      "https://photos.zillowstatic.com/fp/b14c10335bb154ca272119fc96804217-full.webp",
+      "https://photos.zillowstatic.com/fp/931807fddbe16fd83b1010597383b65a-full.webp",
+      "https://photos.zillowstatic.com/fp/66ad7ec5cc88b450b30b6887f0e0bfb0-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.160Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit"
+    ]
+  },
+  "aliya": {
+    "photos": [
+      "images/aliya/1.jpg",
+      "images/aliya/2.jpg",
+      "images/aliya/7.jpg",
+      "images/aliya/3.jpg",
+      "images/aliya/4.jpg",
+      "images/aliya/5.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/46a0ca62c92ee08f0848b5b920c6d307-full.webp",
+      "https://photos.zillowstatic.com/fp/57cb74585f43fd21a36a25647e8e402d-full.webp",
+      "https://photos.zillowstatic.com/fp/ab005f8eec2cdbe430af18bc5a9464dc-full.webp",
+      "https://photos.zillowstatic.com/fp/f15e330939e0a19a29c941384676b057-full.webp",
+      "https://photos.zillowstatic.com/fp/73759395a5cc7dbaeee0cb6422622fc7-full.webp",
+      "https://photos.zillowstatic.com/fp/f8bf343e62cfd54fb1f87dfdaf459846-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.160Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  },
+  "one-blue-slip": {
+    "photos": [
+      "images/one-blue-slip/1.jpg",
+      "images/one-blue-slip/2.jpg",
+      "images/one-blue-slip/26.jpg",
+      "images/one-blue-slip/3.jpg",
+      "images/one-blue-slip/4.jpg",
+      "images/one-blue-slip/5.jpg",
+      "images/one-blue-slip/7.jpg",
+      "images/one-blue-slip/10.jpg",
+      "images/one-blue-slip/11.jpg",
+      "images/one-blue-slip/14.jpg",
+      "images/one-blue-slip/21.jpg"
+    ],
+    "sources": [
+      "https://photos.zillowstatic.com/fp/8cd0888ae8042940810efd7510d42fe2-full.webp",
+      "https://photos.zillowstatic.com/fp/696d9e0e144cbe7d2e9e944d2f746768-full.webp",
+      "https://photos.zillowstatic.com/fp/44e9f1c18e7f3535657aefc7671e1978-full.webp",
+      "https://photos.zillowstatic.com/fp/d9c0162f217327de747fdad594c45889-full.webp",
+      "https://photos.zillowstatic.com/fp/439074f0ed184b0cba0c5250561c41cc-full.webp",
+      "https://photos.zillowstatic.com/fp/653dd373e6911115358cb2a54b2a8ef7-full.webp",
+      "https://photos.zillowstatic.com/fp/54a97a099520264fc1474dee9edc5c57-full.webp",
+      "https://photos.zillowstatic.com/fp/1026c3d35a27fbf13763d635a76acc1f-full.webp",
+      "https://photos.zillowstatic.com/fp/24b7f699dbbcc65619af58402121b1d1-full.webp",
+      "https://photos.zillowstatic.com/fp/4aad43d04a5f3889aac406266cec9ee1-full.webp",
+      "https://photos.zillowstatic.com/fp/120172665bea317f2434436ccb1a31fc-full.webp"
+    ],
+    "checkedAt": "2026-11-30T03:55:13.141Z",
+    "kinds": [
+      "unit",
+      "unit",
+      "floorplan",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit",
+      "unit"
+    ]
+  }
+}
